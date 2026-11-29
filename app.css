@@ -17,9 +17,9 @@
   --glass: rgba(22, 22, 20, .72);
   --shadow: 0 20px 60px -20px rgba(0, 0, 0, .7);
 
-  --f-display: "Instrument Serif", "Noto Serif KR", Georgia, serif;
+  --f-display: "Instrument Serif", Pretendard, sans-serif;
   --f-body: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
-  --f-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  --f-mono: Pretendard, sans-serif;
 
   --ease: cubic-bezier(.22, 1, .36, 1);
   --ease-io: cubic-bezier(.77, 0, .18, 1);
@@ -1321,3 +1321,62 @@ body.top-visible { --bl-head: 76px; }
 /* 관리: 프린트·달력 전체 보기로 가는 버튼 */
 .wk-sec h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 10px; }
 .wk-sec h3 .wk-go { margin-left: auto; align-self: center; }
+
+/* ============ 새 디자인 미리보기: 더 깔끔하게 ============ */
+/* 작은 라벨: 본고딕으로, 조금 더 차분하게 */
+.mono { letter-spacing: .06em; font-weight: 500; }
+/* 블로그 글 속 인용·명조 글씨도 본고딕으로 (글쓰기에서 직접 고른 글꼴은 그대로) */
+.bl-q-line, .bl-q-box, .bl-q-post, .bl-q-mark, .bl-post blockquote { font-family: Pretendard, sans-serif !important; }
+/* 1) 첫 화면 */
+.hero-bottom { display: flex; justify-content: flex-end; margin-top: 30px; }
+/* 2) 필터 */
+.pill.icon-only { width: 36px; padding: 0; justify-content: center; }
+.pill.icon-only svg, #filterBtn svg { width: 15px; height: 15px; }
+#filterBtn { gap: 6px; }
+#filterBtn[aria-expanded="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+#filterN { font-style: normal; font-size: 11px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 99px; background: var(--ink); color: var(--bg); display: inline-grid; place-items: center; }
+#filterBtn[aria-expanded="true"] #filterN { background: var(--bg); color: var(--ink); }
+.filter-panel { display: grid; gap: 12px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg-2); }
+.filter-panel[hidden] { display: none; }
+.fp-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.fp-l { flex: 0 0 34px; font-size: 12.5px; color: var(--ink-3); }
+.filter-panel .palette, .toolbar.stuck .filter-panel .palette { width: auto; height: auto; margin: 0; gap: 8px; flex-wrap: wrap; }
+.filter-panel .spec { flex: none; width: 22px; height: 22px; min-width: 0; border-radius: 50%; border: 1px solid rgba(127,127,127,.35); }
+.filter-panel .spec.on { flex-grow: 0; outline: 2px solid var(--ink); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) { .filter-panel .spec:hover { transform: scale(1.12); } }
+.toolbar.stuck .filter-panel { max-height: 50vh; overflow: auto; }
+.toolbar.stuck .shades.on { display: flex; }
+.count-line:empty { display: none; }
+@media (max-width: 720px) { .toolbar-row { flex-wrap: nowrap; } .toolbar-row .seg { flex: 0 1 auto; } }
+/* 3) 이어서 불러오기 표시 자리 */
+.more-sentinel { height: 1px; }
+/* 6) 주황색은 주요 버튼(.btn)과 하트에만 */
+.progress i { background: var(--ink-3); }
+body.rewinding .progress i { box-shadow: none; }
+.to-top:hover { color: var(--ink); }
+.to-top .ring { stroke: var(--ink-2); }
+.page-kicker { color: var(--ink-3); }
+.archive-head h2 sup { color: var(--ink-3); }
+.drawer .role { color: var(--ink-2); }
+.bl-cat { color: var(--ink-3); }
+.bl-q-line { border-left-color: var(--ink-3); }
+.bl-q-mark::before, .bl-hr-star::before { color: var(--ink-3); }
+.bl-ev-d { background: var(--ink); color: var(--bg); }
+.bl-place-main em { color: var(--ink-2); }
+.print-src > a:first-child { color: var(--ink); }
+/* 7) 휴대폰 위쪽 버튼: 작가 소개 · 메뉴만 (밝기는 메뉴 안에서) */
+.dock-theme { display: none; }
+@media (max-width: 860px) {
+  .topbar #themeBtn { display: none; }
+  .topbar .dock .dock-theme { display: block; text-align: left; padding: 9px 16px; border-radius: 999px; font: inherit; font-size: 13.5px; color: var(--ink-2); background: none; border: 0; border-top: 1px solid var(--nav-line); margin-top: 4px; border-radius: 0 0 10px 10px; cursor: pointer; }
+}
+/* 9) 커서 · 바닥글 */
+.cursor { display: none !important; }
+.footer { padding-bottom: 40px; }
+.footer-admin { color: var(--ink-3); opacity: .6; }
+.footer-admin:hover { opacity: 1; }
+/* 블로그 제목은 한글이 섞여서 숫자·영어까지 본고딕 한 가지로 */
+.bl-read h1, .bl-card h3, .bl-title-in { font-family: Pretendard, sans-serif; font-weight: 600; letter-spacing: -.03em; }
+.bl-read h1 { font-size: clamp(32px, 4.4vw, 54px); line-height: 1.18; }
+.bl-card h3 { font-size: 21px; line-height: 1.35; }
+#filterN[hidden] { display: none; }
