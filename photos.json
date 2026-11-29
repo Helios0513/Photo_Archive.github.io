@@ -7137,5 +7137,27 @@
       ]
     ],
     "light": "bright"
+  },
+  {
+    "filename": "DSC_3193_1795960007076_0.jpg",
+    "info": "NIKON Z 5 61mm f4 1/2000s iso 125",
+    "date": "2026-11-06",
+    "time": "14:43:56",
+    "color": "blue",
+    "palette": [
+      [
+        "sky",
+        0.667
+      ],
+      [
+        "navy",
+        0.228
+      ],
+      [
+        "gray",
+        0.063
+      ]
+    ],
+    "light": "bright"
   }
 ]
