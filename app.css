@@ -1495,3 +1495,5 @@ body.top-visible { --bl-head: 76px; }
 .bl-slug:focus-within { border-color: var(--line-2); }
 .bl-slug span { color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
 .bl-slug input { flex: 1; width: 0; min-width: 0; background: none; border: 0; outline: 0; padding: 8px 0; color: var(--ink); font: inherit; font-size: 14px; }
+/* 블로그: 보관만 사진은 크게 보기 없음 */
+.bl-post img.no-zoom { cursor: default; }
