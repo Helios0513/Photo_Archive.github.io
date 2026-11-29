@@ -1318,14 +1318,13 @@ body.rewinding .progress i { box-shadow: none; }
 .hm-i-pal { display: flex; height: 10px; border-radius: 99px; overflow: hidden; }
 .hm-i-nav { display: flex; align-items: center; gap: 18px; } .hm-i-nav .hm-more { margin: 0; }
 @media (max-width: 860px) { .hm-i { flex-direction: column; align-items: stretch; } .hm-i-photo { flex: none; height: 46vh; } .hm-i-photo img { object-position: center; } }
-/* L: 글자 속 사진 */
-.hm-l { justify-content: center; }
-.hm-l-name { margin: 0; font-family: Pretendard, sans-serif; font-weight: 900; font-size: clamp(72px, 19vw, 340px); letter-spacing: -.07em; line-height: .85; color: transparent; background-size: cover; background-position: center; -webkit-background-clip: text; background-clip: text; transition: background-image 1s ease; }
-.hm-l-foot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 28px; font-size: 14px; color: var(--ink-3); }
-.hm-l-foot .hm-more { margin: 0; }
-.hm-l-name { font-size: clamp(56px, 15.5vw, 290px); letter-spacing: -.06em; padding-right: .04em; }
 
-/* L + I: 아래 칸은 화면 높이를 꽉 채우지 않아도 돼요 */
-.hm-i-below { min-height: 0; padding-top: clamp(48px, 10vh, 120px); padding-bottom: clamp(48px, 10vh, 120px); border-top: 1px solid var(--line); }
 .hm-i-label { margin: 0; font-size: 13px; color: var(--ink-3); }
 .hm-i-label span { margin-left: 6px; font-variant-numeric: tabular-nums; }
+
+/* 홈: 왼쪽 위 작은 이름 + 가운데 사진과 정보 */
+.hm-i { position: relative; justify-content: center; max-width: 1280px; margin: 0 auto; padding-top: calc(var(--top-h) + 72px); padding-bottom: 72px; }
+.hm-small { position: absolute; left: var(--gutter); top: calc(var(--top-h) + 20px); margin: 0; font-family: Pretendard, sans-serif; font-weight: 600; font-size: 15px; letter-spacing: -.01em; }
+.hm-small span { display: block; margin-top: 2px; font-weight: 400; font-size: 12.5px; color: var(--ink-3); }
+@media (max-width: 860px) { .hm-i { padding-top: calc(var(--top-h) + 84px); } }
+@media (max-width: 860px) { .hm-i { gap: 24px; justify-content: flex-start; } .hm-i-photo { height: auto; } .hm-i-photo img { height: auto; max-height: 60vh; } }
