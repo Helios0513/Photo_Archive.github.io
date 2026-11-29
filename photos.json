@@ -6719,5 +6719,423 @@
     ],
     "light": "dark",
     "hidden": true
+  },
+  {
+    "filename": "DSC_2993_1795959540938_0.jpg",
+    "info": "NIKON Z 5 120mm f4 1/250s iso 125",
+    "date": "2026-11-04",
+    "time": "14:26:09",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.303
+      ],
+      [
+        "forest",
+        0.277
+      ],
+      [
+        "orange",
+        0.134
+      ],
+      [
+        "gray",
+        0.096
+      ],
+      [
+        "brown",
+        0.044
+      ]
+    ],
+    "light": "mid"
+  },
+  {
+    "filename": "DSC_2975_1795959540938_1.jpg",
+    "info": "NIKON Z 5 120mm f10 1/200s iso 250",
+    "date": "2026-11-04",
+    "time": "15:06:12",
+    "color": "blue",
+    "palette": [
+      [
+        "navy",
+        0.806
+      ],
+      [
+        "white",
+        0.081
+      ],
+      [
+        "sky",
+        0.041
+      ]
+    ],
+    "light": "dark"
+  },
+  {
+    "filename": "DSC_3009_1795959540938_2.jpg",
+    "info": "NIKON Z 5 64mm f9 1/800s iso 125",
+    "date": "2026-11-05",
+    "time": "10:54:55",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.318
+      ],
+      [
+        "sky",
+        0.222
+      ],
+      [
+        "brown",
+        0.152
+      ],
+      [
+        "gray",
+        0.139
+      ],
+      [
+        "black",
+        0.115
+      ]
+    ],
+    "light": "bright"
+  },
+  {
+    "filename": "DSC_3031_1795959540938_3.jpg",
+    "info": "NIKON Z 5 60mm f11 1/80s iso 125",
+    "date": "2026-11-05",
+    "time": "11:11:41",
+    "color": "black",
+    "palette": [
+      [
+        "black",
+        0.234
+      ],
+      [
+        "forest",
+        0.21
+      ],
+      [
+        "brown",
+        0.132
+      ],
+      [
+        "white",
+        0.121
+      ],
+      [
+        "orange",
+        0.069
+      ]
+    ],
+    "light": "dark"
+  },
+  {
+    "filename": "DSC_3042_1795959540938_4.jpg",
+    "info": "NIKON Z 5 33mm f7.1 1/640s iso 125",
+    "date": "2026-11-05",
+    "time": "11:19:33",
+    "color": "blue",
+    "palette": [
+      [
+        "navy",
+        0.556
+      ],
+      [
+        "orange",
+        0.207
+      ],
+      [
+        "sky",
+        0.188
+      ]
+    ],
+    "light": "mid"
+  },
+  {
+    "filename": "DSC_3045_1795959540938_5.jpg",
+    "info": "NIKON Z 5 61mm f11 1/400s iso 125",
+    "date": "2026-11-05",
+    "time": "11:23:19",
+    "color": "blue",
+    "palette": [
+      [
+        "navy",
+        0.242
+      ],
+      [
+        "orange",
+        0.181
+      ],
+      [
+        "sky",
+        0.16
+      ],
+      [
+        "forest",
+        0.155
+      ],
+      [
+        "brown",
+        0.127
+      ]
+    ],
+    "light": "mid"
+  },
+  {
+    "filename": "DSC_3053_1795959540938_6.jpg",
+    "info": "NIKON Z 5 120mm f4 1/800s iso 800",
+    "date": "2026-11-05",
+    "time": "11:26:30",
+    "color": "black",
+    "palette": [
+      [
+        "black",
+        0.76
+      ],
+      [
+        "brown",
+        0.075
+      ],
+      [
+        "navy",
+        0.034
+      ]
+    ],
+    "light": "dark"
+  },
+  {
+    "filename": "DSC_3056_1795959540938_7.jpg",
+    "info": "NIKON Z 5 51mm f4 1/80s iso 800",
+    "date": "2026-11-05",
+    "time": "11:28:20",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.696
+      ],
+      [
+        "orange",
+        0.176
+      ],
+      [
+        "forest",
+        0.04
+      ],
+      [
+        "black",
+        0.036
+      ],
+      [
+        "white",
+        0.035
+      ]
+    ],
+    "light": "dark"
+  },
+  {
+    "filename": "DSC_3093_1795959540938_8.jpg",
+    "info": "NIKON Z 5 54mm f4 1/320s iso 640",
+    "date": "2026-11-05",
+    "time": "14:13:10",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.631
+      ],
+      [
+        "brown",
+        0.191
+      ],
+      [
+        "forest",
+        0.134
+      ]
+    ],
+    "light": "bright"
+  },
+  {
+    "filename": "DSC_3106_1795959540938_9.jpg",
+    "info": "NIKON Z 5 120mm f10 1/250s iso 125",
+    "date": "2026-11-06",
+    "time": "12:34:52",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.393
+      ],
+      [
+        "gray",
+        0.292
+      ],
+      [
+        "brown",
+        0.118
+      ],
+      [
+        "black",
+        0.098
+      ],
+      [
+        "forest",
+        0.041
+      ]
+    ],
+    "light": "mid"
+  },
+  {
+    "filename": "DSC_3125_1795959540938_10.jpg",
+    "info": "NIKON Z 5 49mm f4 1/1250s iso 125",
+    "date": "2026-11-06",
+    "time": "12:45:02",
+    "color": "warm",
+    "palette": [
+      [
+        "yellow",
+        0.214
+      ],
+      [
+        "forest",
+        0.211
+      ],
+      [
+        "orange",
+        0.203
+      ],
+      [
+        "brown",
+        0.132
+      ],
+      [
+        "red",
+        0.111
+      ]
+    ],
+    "light": "mid"
+  },
+  {
+    "filename": "DSC_3128_1795959540938_11.jpg",
+    "info": "NIKON Z 5 49mm f4 1/1600s iso 125",
+    "date": "2026-11-06",
+    "time": "12:45:30",
+    "color": "green",
+    "palette": [
+      [
+        "forest",
+        0.508
+      ],
+      [
+        "green",
+        0.227
+      ],
+      [
+        "brown",
+        0.105
+      ],
+      [
+        "red",
+        0.06
+      ],
+      [
+        "orange",
+        0.037
+      ]
+    ],
+    "light": "dark"
+  },
+  {
+    "filename": "DSC_3130_1795959540938_12.jpg",
+    "info": "NIKON Z 5 120mm f4 1/1250s iso 125",
+    "date": "2026-11-06",
+    "time": "12:47:23",
+    "color": "green",
+    "palette": [
+      [
+        "forest",
+        0.276
+      ],
+      [
+        "brown",
+        0.175
+      ],
+      [
+        "red",
+        0.144
+      ],
+      [
+        "green",
+        0.13
+      ],
+      [
+        "orange",
+        0.126
+      ]
+    ],
+    "light": "mid"
+  },
+  {
+    "filename": "DSC_3135_1795959540938_13.jpg",
+    "info": "NIKON Z 5 68mm f4 1/1600s iso 125",
+    "date": "2026-11-06",
+    "time": "12:48:19",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.27
+      ],
+      [
+        "forest",
+        0.199
+      ],
+      [
+        "orange",
+        0.136
+      ],
+      [
+        "brown",
+        0.131
+      ],
+      [
+        "sky",
+        0.059
+      ]
+    ],
+    "light": "bright"
+  },
+  {
+    "filename": "DSC_3154_1795959540938_14.jpg",
+    "info": "NIKON Z 5 120mm f13 1/125s iso 125",
+    "date": "2026-11-06",
+    "time": "13:45:05",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.313
+      ],
+      [
+        "orange",
+        0.276
+      ],
+      [
+        "white",
+        0.26
+      ],
+      [
+        "sea",
+        0.099
+      ],
+      [
+        "sky",
+        0.032
+      ]
+    ],
+    "light": "bright"
   }
 ]
