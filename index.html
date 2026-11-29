@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@100..800&family=Noto+Serif+KR:wght@200..900&display=swap">
-<link rel="stylesheet" href="app.css?v=76">
+<link rel="stylesheet" href="app.css?v=77">
 <script>
   // 저장된 밝기 모드를 화면이 그려지기 전에 적용해 깜빡임을 막아요.
   try { var t = localStorage.getItem('hm-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -39,7 +39,8 @@
   </a>
   <nav class="dock" id="dock" aria-label="주요 메뉴">
     <span class="dock-ind" id="dockInd"></span>
-    <a href="#/" data-route="home">사진</a>
+    <a href="#/" data-route="home">홈</a>
+    <a href="#/photos" data-route="photos">사진</a>
     <a href="#/blog" data-route="blog">블로그</a>
     <a href="#/guestbook" data-route="guestbook">방명록</a>
     <button type="button" class="dock-theme" id="dockTheme">밝기 바꾸기</button>
@@ -180,6 +181,6 @@
 <div class="toast" id="toast"></div>
 <div class="curtain" id="curtain"></div>
 
-<script src="app.js?v=76" defer></script>
+<script src="app.js?v=77" defer></script>
 </body>
 </html>
