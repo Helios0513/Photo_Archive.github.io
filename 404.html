@@ -15,7 +15,6 @@
     var to = '/';
     if (page === 'p.html' && hash) to = '/#/p/' + encodeURIComponent(hash);
     else if (page === 'p.html' || page === 'projects.html') to = q.get('project') ? '/#/projects/' + encodeURIComponent(q.get('project')) : '/#/projects';
-    else if (page === 'graph.html') to = '/#/constellation';
     else if (page === 'guestbook.html') to = '/#/guestbook';
     else if (page === 'upload.html') to = '/#/studio';
     // 블로그 글 주소(/blog/주소이름)는 그 글로
