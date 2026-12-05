@@ -1333,3 +1333,7 @@ body.rewinding .progress i { box-shadow: none; }
 @media (max-width: 860px) { .hm-home .hm-i { flex-direction: column; align-items: stretch; } .hm-home .hm-i-photo { height: auto; } .hm-clip { font-size: clamp(44px, 14vw, 72px); } }
 /* 홈: 이름도 사진과 같은 왼쪽 선에서 시작 */
 .hm-home .hm-top { width: 100%; max-width: 1280px; margin: 0 auto; }
+
+/* 크게 보기: 사진 위에서는 브라우저가 화면 전체를 확대하지 않고, 사진만 확대돼요 */
+.lb-stage { touch-action: none; }
+.lb-note-bar { touch-action: manipulation; }
