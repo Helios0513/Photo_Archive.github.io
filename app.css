@@ -872,8 +872,7 @@ body.social-on .ph-info .ph-exif, body.social-on .ph-info .ph-story { padding-ri
   .loved-rank b { font-size: 26px; }
 }
 @media (max-width: 720px) {
-  #lbFull, #lbInfoBtn { display: none; }
-  .lb.no-info .lb-info { display: block; }
+  #lbFull { display: none; }
   .lb-top { left: 12px; right: 8px; }
   .lb-top .mono { white-space: nowrap; }
   .lb-tools { gap: 0; }
