@@ -7159,5 +7159,87 @@
       ]
     ],
     "light": "bright"
+  },
+  {
+    "filename": "DSC_3556_1798730083963_0.jpg",
+    "info": "NIKON Z 5 120mm f4 1/160s iso 1600",
+    "date": "2026-12-04",
+    "time": "14:27:23",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.682
+      ],
+      [
+        "black",
+        0.16
+      ],
+      [
+        "brown",
+        0.101
+      ],
+      [
+        "gray",
+        0.056
+      ]
+    ],
+    "light": "bright"
+  },
+  {
+    "filename": "DSC_3584_1798730083963_1.jpg",
+    "info": "NIKON Z 5 72mm f4 1/30s iso 800",
+    "date": "2026-12-10",
+    "time": "18:09:12",
+    "color": "black",
+    "palette": [
+      [
+        "black",
+        0.453
+      ],
+      [
+        "brown",
+        0.179
+      ],
+      [
+        "navy",
+        0.101
+      ],
+      [
+        "purple",
+        0.072
+      ],
+      [
+        "gray",
+        0.052
+      ]
+    ],
+    "light": "dark"
+  },
+  {
+    "filename": "DSC_3589_1798730083963_2.jpg",
+    "info": "NIKON Z 5 84mm f4 1/20s iso 800",
+    "date": "2026-12-10",
+    "time": "18:09:46",
+    "color": "black",
+    "palette": [
+      [
+        "black",
+        0.38
+      ],
+      [
+        "brown",
+        0.281
+      ],
+      [
+        "gray",
+        0.111
+      ],
+      [
+        "navy",
+        0.092
+      ]
+    ],
+    "light": "dark"
   }
 ]
