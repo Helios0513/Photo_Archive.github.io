@@ -7241,5 +7241,3570 @@
       ]
     ],
     "light": "dark"
+  },
+  {
+    "filename": "IMG_3303_1798731664858_0.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/60s iso 100",
+    "date": "2026-11-04",
+    "time": "05:28:52",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.458
+      ],
+      [
+        "brown",
+        0.131
+      ],
+      [
+        "gray",
+        0.118
+      ],
+      [
+        "white",
+        0.068
+      ],
+      [
+        "lime",
+        0.044
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3306_1798731664858_1.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/120s iso 200",
+    "date": "2026-11-04",
+    "time": "05:42:09",
+    "color": "gray",
+    "palette": [
+      [
+        "gray",
+        0.563
+      ],
+      [
+        "white",
+        0.174
+      ],
+      [
+        "sky",
+        0.101
+      ],
+      [
+        "navy",
+        0.094
+      ],
+      [
+        "purple",
+        0.033
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3307_1798731664858_2.jpg",
+    "info": "Apple iPhone 17 Pro 17mm f2.8 1/60s iso 640",
+    "date": "2026-11-04",
+    "time": "06:02:44",
+    "color": "blue",
+    "palette": [
+      [
+        "sky",
+        0.511
+      ],
+      [
+        "sea",
+        0.272
+      ],
+      [
+        "navy",
+        0.134
+      ],
+      [
+        "gray",
+        0.047
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3309_1798731664858_3.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/1800s iso 80",
+    "date": "2026-11-04",
+    "time": "08:00:42",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.366
+      ],
+      [
+        "gray",
+        0.334
+      ],
+      [
+        "sky",
+        0.116
+      ],
+      [
+        "black",
+        0.048
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3310_1798731664858_4.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/100s iso 320",
+    "date": "2026-11-04",
+    "time": "08:59:58",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.206
+      ],
+      [
+        "forest",
+        0.175
+      ],
+      [
+        "gray",
+        0.126
+      ],
+      [
+        "brown",
+        0.105
+      ],
+      [
+        "white",
+        0.101
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3311_1798731664858_5.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/100s iso 320",
+    "date": "2026-11-04",
+    "time": "09:00:08",
+    "color": "green",
+    "palette": [
+      [
+        "forest",
+        0.397
+      ],
+      [
+        "white",
+        0.249
+      ],
+      [
+        "red",
+        0.098
+      ],
+      [
+        "yellow",
+        0.073
+      ],
+      [
+        "brown",
+        0.052
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3313_1798731664858_6.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/55s iso 250",
+    "date": "2026-11-04",
+    "time": "10:16:13",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.428
+      ],
+      [
+        "gray",
+        0.344
+      ],
+      [
+        "black",
+        0.058
+      ],
+      [
+        "orange",
+        0.041
+      ],
+      [
+        "navy",
+        0.039
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3318_1798731664858_7.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/60s iso 250",
+    "date": "2026-11-04",
+    "time": "10:20:56",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.643
+      ],
+      [
+        "black",
+        0.149
+      ],
+      [
+        "gray",
+        0.112
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3319_1798731664858_8.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/5000s iso 80",
+    "date": "2026-11-04",
+    "time": "10:30:21",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.297
+      ],
+      [
+        "orange",
+        0.241
+      ],
+      [
+        "yellow",
+        0.139
+      ],
+      [
+        "brown",
+        0.094
+      ],
+      [
+        "gray",
+        0.054
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3323_1798731664858_9.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/70s iso 200",
+    "date": "2026-11-04",
+    "time": "13:01:40",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.42
+      ],
+      [
+        "brown",
+        0.354
+      ],
+      [
+        "red",
+        0.12
+      ],
+      [
+        "white",
+        0.048
+      ],
+      [
+        "black",
+        0.033
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3324_1798731664858_10.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 320",
+    "date": "2026-11-04",
+    "time": "13:02:57",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.423
+      ],
+      [
+        "brown",
+        0.156
+      ],
+      [
+        "black",
+        0.149
+      ],
+      [
+        "forest",
+        0.135
+      ],
+      [
+        "gray",
+        0.039
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3325_1798731664858_11.jpg",
+    "info": "Apple iPhone 17 Pro 17mm f2.8 1/120s iso 80",
+    "date": "2026-11-04",
+    "time": "13:33:17",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.251
+      ],
+      [
+        "orange",
+        0.249
+      ],
+      [
+        "gray",
+        0.188
+      ],
+      [
+        "brown",
+        0.129
+      ],
+      [
+        "sky",
+        0.081
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3326_1798731664858_12.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/1900s iso 64",
+    "date": "2026-11-04",
+    "time": "14:11:57",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.43
+      ],
+      [
+        "gray",
+        0.188
+      ],
+      [
+        "red",
+        0.132
+      ],
+      [
+        "forest",
+        0.078
+      ],
+      [
+        "brown",
+        0.064
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3333_1798731664858_13.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/180s iso 40",
+    "date": "2026-11-04",
+    "time": "14:16:19",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.561
+      ],
+      [
+        "black",
+        0.139
+      ],
+      [
+        "gray",
+        0.117
+      ],
+      [
+        "purple",
+        0.101
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3334_1798731664858_14.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/100s iso 160",
+    "date": "2026-11-04",
+    "time": "15:09:30",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.257
+      ],
+      [
+        "gray",
+        0.199
+      ],
+      [
+        "brown",
+        0.171
+      ],
+      [
+        "red",
+        0.139
+      ],
+      [
+        "black",
+        0.083
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3000_1798731664858_15.jpg",
+    "info": "NIKON Z 5 52mm f6.3 1/13s iso 125",
+    "date": "2026-11-04",
+    "time": "15:13:56",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.374
+      ],
+      [
+        "brown",
+        0.316
+      ],
+      [
+        "white",
+        0.088
+      ],
+      [
+        "forest",
+        0.074
+      ],
+      [
+        "black",
+        0.058
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3002_1798731664858_16.jpg",
+    "info": "NIKON Z 5 48mm f4 1/60s iso 1600",
+    "date": "2026-11-04",
+    "time": "15:44:42",
+    "color": "gray",
+    "palette": [
+      [
+        "gray",
+        0.339
+      ],
+      [
+        "white",
+        0.193
+      ],
+      [
+        "sky",
+        0.124
+      ],
+      [
+        "red",
+        0.082
+      ],
+      [
+        "brown",
+        0.061
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3343_1798731664858_17.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 320",
+    "date": "2026-11-04",
+    "time": "19:18:02",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.604
+      ],
+      [
+        "white",
+        0.164
+      ],
+      [
+        "brown",
+        0.074
+      ],
+      [
+        "forest",
+        0.047
+      ],
+      [
+        "yellow",
+        0.046
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3344_1798731664858_18.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 200",
+    "date": "2026-11-04",
+    "time": "19:18:44",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.459
+      ],
+      [
+        "brown",
+        0.397
+      ],
+      [
+        "sky",
+        0.073
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3346_1798731664858_19.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 250",
+    "date": "2026-11-04",
+    "time": "19:23:49",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.436
+      ],
+      [
+        "white",
+        0.274
+      ],
+      [
+        "brown",
+        0.135
+      ],
+      [
+        "gray",
+        0.063
+      ],
+      [
+        "black",
+        0.053
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3349_1798731664858_20.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/35s iso 200",
+    "date": "2026-11-04",
+    "time": "19:57:32",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.518
+      ],
+      [
+        "brown",
+        0.098
+      ],
+      [
+        "white",
+        0.095
+      ],
+      [
+        "navy",
+        0.091
+      ],
+      [
+        "sky",
+        0.057
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3005_1798731664858_21.jpg",
+    "info": "NIKON Z 5 24mm f4 1/8s iso 200",
+    "date": "2026-11-05",
+    "time": "09:05:34",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.528
+      ],
+      [
+        "brown",
+        0.348
+      ],
+      [
+        "black",
+        0.05
+      ],
+      [
+        "gray",
+        0.033
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3007_1798731664858_22.jpg",
+    "info": "NIKON Z 5 79mm f4 1/13s iso 1000",
+    "date": "2026-11-05",
+    "time": "09:06:17",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.347
+      ],
+      [
+        "orange",
+        0.319
+      ],
+      [
+        "black",
+        0.119
+      ],
+      [
+        "gray",
+        0.058
+      ],
+      [
+        "forest",
+        0.044
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3038_1798731664858_23.jpg",
+    "info": "NIKON Z 5 83mm f11 1/80s iso 125",
+    "date": "2026-11-05",
+    "time": "11:15:52",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.284
+      ],
+      [
+        "white",
+        0.252
+      ],
+      [
+        "orange",
+        0.246
+      ],
+      [
+        "black",
+        0.152
+      ],
+      [
+        "gray",
+        0.059
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3039_1798731664858_24.jpg",
+    "info": "NIKON Z 5 86mm f7.1 1/125s iso 125",
+    "date": "2026-11-05",
+    "time": "11:16:12",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.471
+      ],
+      [
+        "green",
+        0.286
+      ],
+      [
+        "brown",
+        0.133
+      ],
+      [
+        "forest",
+        0.074
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3353_1798731664858_25.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/2500s iso 80",
+    "date": "2026-11-05",
+    "time": "11:42:37",
+    "color": "black",
+    "palette": [
+      [
+        "black",
+        0.232
+      ],
+      [
+        "brown",
+        0.193
+      ],
+      [
+        "orange",
+        0.149
+      ],
+      [
+        "white",
+        0.109
+      ],
+      [
+        "red",
+        0.107
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3354_1798731664858_26.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/100s iso 100",
+    "date": "2026-11-05",
+    "time": "11:50:32",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.384
+      ],
+      [
+        "brown",
+        0.222
+      ],
+      [
+        "orange",
+        0.208
+      ],
+      [
+        "black",
+        0.071
+      ],
+      [
+        "gray",
+        0.06
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3355_1798731664858_27.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/140s iso 50",
+    "date": "2026-11-05",
+    "time": "12:01:33",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.466
+      ],
+      [
+        "brown",
+        0.288
+      ],
+      [
+        "orange",
+        0.102
+      ],
+      [
+        "gray",
+        0.047
+      ],
+      [
+        "yellow",
+        0.036
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3356_1798731664858_28.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/500s iso 80",
+    "date": "2026-11-05",
+    "time": "12:01:37",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.676
+      ],
+      [
+        "gray",
+        0.144
+      ],
+      [
+        "orange",
+        0.091
+      ],
+      [
+        "brown",
+        0.041
+      ],
+      [
+        "red",
+        0.038
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3357_1798731664858_29.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/100s iso 125",
+    "date": "2026-11-05",
+    "time": "12:03:42",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.269
+      ],
+      [
+        "brown",
+        0.25
+      ],
+      [
+        "orange",
+        0.199
+      ],
+      [
+        "gray",
+        0.111
+      ],
+      [
+        "forest",
+        0.047
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3359_1798731664858_30.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/380s iso 64",
+    "date": "2026-11-05",
+    "time": "12:11:59",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.696
+      ],
+      [
+        "forest",
+        0.072
+      ],
+      [
+        "orange",
+        0.053
+      ],
+      [
+        "gray",
+        0.053
+      ],
+      [
+        "yellow",
+        0.048
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3060_1798731664858_31.jpg",
+    "info": "NIKON Z 5 24mm f9 1/500s iso 200",
+    "date": "2026-11-05",
+    "time": "12:43:15",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.229
+      ],
+      [
+        "white",
+        0.224
+      ],
+      [
+        "brown",
+        0.178
+      ],
+      [
+        "gray",
+        0.134
+      ],
+      [
+        "black",
+        0.073
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3061_1798731664858_32.jpg",
+    "info": "NIKON Z 5 115mm f9 1/200s iso 200",
+    "date": "2026-11-05",
+    "time": "12:43:39",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.507
+      ],
+      [
+        "brown",
+        0.247
+      ],
+      [
+        "white",
+        0.083
+      ],
+      [
+        "forest",
+        0.064
+      ],
+      [
+        "gray",
+        0.057
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3362_1798731664858_33.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 200",
+    "date": "2026-11-05",
+    "time": "12:57:44",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.535
+      ],
+      [
+        "gray",
+        0.189
+      ],
+      [
+        "black",
+        0.157
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3364_1798731664858_34.jpg",
+    "info": "Apple iPhone 17 Pro 17mm f2.8 1/640s iso 32",
+    "date": "2026-11-05",
+    "time": "13:22:05",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.412
+      ],
+      [
+        "brown",
+        0.201
+      ],
+      [
+        "gray",
+        0.137
+      ],
+      [
+        "white",
+        0.081
+      ],
+      [
+        "red",
+        0.05
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3065_1798731664858_35.jpg",
+    "info": "NIKON Z 5 46mm f4 1/80s iso 1600",
+    "date": "2026-11-05",
+    "time": "13:48:50",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.614
+      ],
+      [
+        "orange",
+        0.242
+      ],
+      [
+        "red",
+        0.097
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3365_1798731664858_36.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 125",
+    "date": "2026-11-05",
+    "time": "13:50:26",
+    "color": "gray",
+    "palette": [
+      [
+        "gray",
+        0.383
+      ],
+      [
+        "white",
+        0.254
+      ],
+      [
+        "orange",
+        0.111
+      ],
+      [
+        "black",
+        0.094
+      ],
+      [
+        "brown",
+        0.07
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3066_1798731664858_37.jpg",
+    "info": "NIKON Z 5 65mm f4 1/50s iso 1600",
+    "date": "2026-11-05",
+    "time": "13:52:47",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.539
+      ],
+      [
+        "gray",
+        0.184
+      ],
+      [
+        "brown",
+        0.051
+      ],
+      [
+        "forest",
+        0.05
+      ],
+      [
+        "black",
+        0.045
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3067_1798731664858_38.jpg",
+    "info": "NIKON Z 5 28mm f4 1/250s iso 1600",
+    "date": "2026-11-05",
+    "time": "13:53:03",
+    "color": "black",
+    "palette": [
+      [
+        "black",
+        0.36
+      ],
+      [
+        "gray",
+        0.184
+      ],
+      [
+        "white",
+        0.135
+      ],
+      [
+        "brown",
+        0.131
+      ],
+      [
+        "red",
+        0.048
+      ]
+    ],
+    "light": "dark",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3068_1798731664858_39.jpg",
+    "info": "NIKON Z 5 42mm f4 1/160s iso 1600",
+    "date": "2026-11-05",
+    "time": "13:53:21",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.475
+      ],
+      [
+        "gray",
+        0.127
+      ],
+      [
+        "forest",
+        0.112
+      ],
+      [
+        "navy",
+        0.064
+      ],
+      [
+        "green",
+        0.061
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3071_1798731664858_40.jpg",
+    "info": "NIKON Z 5 102mm f11 1/500s iso 200",
+    "date": "2026-11-05",
+    "time": "13:54:07",
+    "color": "blue",
+    "palette": [
+      [
+        "navy",
+        0.221
+      ],
+      [
+        "orange",
+        0.147
+      ],
+      [
+        "green",
+        0.132
+      ],
+      [
+        "sky",
+        0.119
+      ],
+      [
+        "red",
+        0.117
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3082_1798731664858_41.jpg",
+    "info": "NIKON Z 5 67mm f11 1/200s iso 200",
+    "date": "2026-11-05",
+    "time": "14:01:20",
+    "color": "black",
+    "palette": [
+      [
+        "black",
+        0.336
+      ],
+      [
+        "white",
+        0.208
+      ],
+      [
+        "navy",
+        0.119
+      ],
+      [
+        "yellow",
+        0.08
+      ],
+      [
+        "sky",
+        0.055
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3084_1798731664858_42.jpg",
+    "info": "NIKON Z 5 120mm f11 1/250s iso 200",
+    "date": "2026-11-05",
+    "time": "14:01:55",
+    "color": "warm",
+    "palette": [
+      [
+        "yellow",
+        0.225
+      ],
+      [
+        "forest",
+        0.139
+      ],
+      [
+        "white",
+        0.131
+      ],
+      [
+        "black",
+        0.113
+      ],
+      [
+        "navy",
+        0.086
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3087_1798731664858_43.jpg",
+    "info": "NIKON Z 5 62mm f4 1/125s iso 640",
+    "date": "2026-11-05",
+    "time": "14:05:26",
+    "color": "green",
+    "palette": [
+      [
+        "green",
+        0.47
+      ],
+      [
+        "forest",
+        0.178
+      ],
+      [
+        "brown",
+        0.109
+      ],
+      [
+        "sky",
+        0.062
+      ],
+      [
+        "lime",
+        0.052
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3374_1798731664858_44.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/60s iso 1250",
+    "date": "2026-11-05",
+    "time": "14:08:31",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.422
+      ],
+      [
+        "brown",
+        0.265
+      ],
+      [
+        "forest",
+        0.196
+      ],
+      [
+        "yellow",
+        0.052
+      ],
+      [
+        "lime",
+        0.035
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3375_1798731664858_45.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/40s iso 640",
+    "date": "2026-11-05",
+    "time": "14:08:33",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.423
+      ],
+      [
+        "forest",
+        0.213
+      ],
+      [
+        "brown",
+        0.191
+      ],
+      [
+        "lime",
+        0.048
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3089_1798731664858_46.jpg",
+    "info": "NIKON Z 5 37mm f4 1/30s iso 640",
+    "date": "2026-11-05",
+    "time": "14:09:22",
+    "color": "black",
+    "palette": [
+      [
+        "black",
+        0.278
+      ],
+      [
+        "brown",
+        0.242
+      ],
+      [
+        "navy",
+        0.147
+      ],
+      [
+        "gray",
+        0.079
+      ],
+      [
+        "orange",
+        0.066
+      ]
+    ],
+    "light": "dark",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3092_1798731664858_47.jpg",
+    "info": "NIKON Z 5 54mm f4 1/320s iso 640",
+    "date": "2026-11-05",
+    "time": "14:13:07",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.634
+      ],
+      [
+        "forest",
+        0.161
+      ],
+      [
+        "brown",
+        0.092
+      ],
+      [
+        "yellow",
+        0.09
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3094_1798731664858_48.jpg",
+    "info": "NIKON Z 5 120mm f4 1/30s iso 640",
+    "date": "2026-11-05",
+    "time": "14:13:35",
+    "color": "gray",
+    "palette": [
+      [
+        "gray",
+        0.295
+      ],
+      [
+        "white",
+        0.231
+      ],
+      [
+        "red",
+        0.183
+      ],
+      [
+        "navy",
+        0.102
+      ],
+      [
+        "brown",
+        0.102
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3376_1798731664858_49.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/60s iso 800",
+    "date": "2026-11-05",
+    "time": "14:20:54",
+    "color": "warm",
+    "palette": [
+      [
+        "red",
+        0.501
+      ],
+      [
+        "orange",
+        0.169
+      ],
+      [
+        "brown",
+        0.147
+      ],
+      [
+        "white",
+        0.071
+      ],
+      [
+        "pink",
+        0.04
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3096_1798731664858_50.jpg",
+    "info": "NIKON Z 5 41mm f4 1/100s iso 640",
+    "date": "2026-11-05",
+    "time": "14:36:36",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.482
+      ],
+      [
+        "orange",
+        0.132
+      ],
+      [
+        "purple",
+        0.065
+      ],
+      [
+        "red",
+        0.058
+      ],
+      [
+        "white",
+        0.053
+      ]
+    ],
+    "light": "dark",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3378_1798731664858_51.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/110s iso 125",
+    "date": "2026-11-05",
+    "time": "14:44:04",
+    "color": "green",
+    "palette": [
+      [
+        "green",
+        0.347
+      ],
+      [
+        "orange",
+        0.229
+      ],
+      [
+        "brown",
+        0.187
+      ],
+      [
+        "red",
+        0.068
+      ],
+      [
+        "lime",
+        0.065
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3379_1798731664858_52.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/100s iso 100",
+    "date": "2026-11-05",
+    "time": "14:44:10",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.268
+      ],
+      [
+        "orange",
+        0.197
+      ],
+      [
+        "red",
+        0.181
+      ],
+      [
+        "green",
+        0.07
+      ],
+      [
+        "pink",
+        0.066
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3380_1798731664858_53.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/75s iso 200",
+    "date": "2026-11-05",
+    "time": "14:47:14",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.462
+      ],
+      [
+        "brown",
+        0.355
+      ],
+      [
+        "green",
+        0.05
+      ],
+      [
+        "yellow",
+        0.036
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3386_1798731664858_54.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/100s iso 64",
+    "date": "2026-11-05",
+    "time": "15:01:54",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.293
+      ],
+      [
+        "orange",
+        0.121
+      ],
+      [
+        "black",
+        0.1
+      ],
+      [
+        "red",
+        0.1
+      ],
+      [
+        "white",
+        0.099
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3389_1798731664858_55.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/120s iso 125",
+    "date": "2026-11-05",
+    "time": "16:55:26",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.631
+      ],
+      [
+        "gray",
+        0.219
+      ],
+      [
+        "forest",
+        0.06
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3391_1798731664858_56.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/120s iso 160",
+    "date": "2026-11-05",
+    "time": "16:56:36",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.522
+      ],
+      [
+        "gray",
+        0.231
+      ],
+      [
+        "orange",
+        0.038
+      ],
+      [
+        "sky",
+        0.036
+      ],
+      [
+        "brown",
+        0.03
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3396_1798731664858_57.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/100s iso 100",
+    "date": "2026-11-05",
+    "time": "17:51:48",
+    "color": "blue",
+    "palette": [
+      [
+        "navy",
+        0.506
+      ],
+      [
+        "white",
+        0.187
+      ],
+      [
+        "orange",
+        0.132
+      ],
+      [
+        "sky",
+        0.073
+      ],
+      [
+        "yellow",
+        0.048
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3397_1798731664858_58.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/120s iso 160",
+    "date": "2026-11-05",
+    "time": "18:27:52",
+    "color": "warm",
+    "palette": [
+      [
+        "yellow",
+        0.19
+      ],
+      [
+        "brown",
+        0.187
+      ],
+      [
+        "orange",
+        0.151
+      ],
+      [
+        "red",
+        0.131
+      ],
+      [
+        "gray",
+        0.094
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3400_1798731664858_59.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/120s iso 250",
+    "date": "2026-11-05",
+    "time": "19:29:09",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.409
+      ],
+      [
+        "gray",
+        0.218
+      ],
+      [
+        "white",
+        0.185
+      ],
+      [
+        "brown",
+        0.12
+      ],
+      [
+        "black",
+        0.05
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3402_1798731664858_60.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/60s iso 200",
+    "date": "2026-11-05",
+    "time": "19:40:00",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.453
+      ],
+      [
+        "gray",
+        0.139
+      ],
+      [
+        "white",
+        0.129
+      ],
+      [
+        "brown",
+        0.082
+      ],
+      [
+        "black",
+        0.076
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3404_1798731664858_61.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/120s iso 80",
+    "date": "2026-11-05",
+    "time": "19:45:12",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.363
+      ],
+      [
+        "yellow",
+        0.231
+      ],
+      [
+        "black",
+        0.164
+      ],
+      [
+        "brown",
+        0.12
+      ],
+      [
+        "white",
+        0.086
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3405_1798731664858_62.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/230s iso 200",
+    "date": "2026-11-05",
+    "time": "19:46:43",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.336
+      ],
+      [
+        "gray",
+        0.257
+      ],
+      [
+        "orange",
+        0.219
+      ],
+      [
+        "white",
+        0.129
+      ],
+      [
+        "yellow",
+        0.035
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3406_1798731664858_63.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/120s iso 64",
+    "date": "2026-11-05",
+    "time": "19:46:51",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.449
+      ],
+      [
+        "brown",
+        0.246
+      ],
+      [
+        "white",
+        0.18
+      ],
+      [
+        "sky",
+        0.066
+      ],
+      [
+        "navy",
+        0.038
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3407_1798731664858_64.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/230s iso 200",
+    "date": "2026-11-05",
+    "time": "19:47:26",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.301
+      ],
+      [
+        "brown",
+        0.259
+      ],
+      [
+        "gray",
+        0.252
+      ],
+      [
+        "white",
+        0.102
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3409_1798731664858_65.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/120s iso 50",
+    "date": "2026-11-05",
+    "time": "21:14:30",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.297
+      ],
+      [
+        "brown",
+        0.252
+      ],
+      [
+        "yellow",
+        0.179
+      ],
+      [
+        "white",
+        0.15
+      ],
+      [
+        "black",
+        0.062
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3430_1798731664858_66.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 400",
+    "date": "2026-11-05",
+    "time": "23:21:26",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.489
+      ],
+      [
+        "orange",
+        0.192
+      ],
+      [
+        "brown",
+        0.155
+      ],
+      [
+        "gray",
+        0.098
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3431_1798731664858_67.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 200",
+    "date": "2026-11-05",
+    "time": "23:23:40",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.343
+      ],
+      [
+        "white",
+        0.186
+      ],
+      [
+        "yellow",
+        0.184
+      ],
+      [
+        "brown",
+        0.182
+      ],
+      [
+        "gray",
+        0.038
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3432_1798731664858_68.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/50s iso 1250",
+    "date": "2026-11-05",
+    "time": "23:24:00",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.287
+      ],
+      [
+        "brown",
+        0.251
+      ],
+      [
+        "navy",
+        0.154
+      ],
+      [
+        "red",
+        0.137
+      ],
+      [
+        "sky",
+        0.084
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3411_1798731664858_69.jpg",
+    "info": "",
+    "date": "2026-11-06",
+    "time": "00:14:24",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.296
+      ],
+      [
+        "brown",
+        0.236
+      ],
+      [
+        "navy",
+        0.174
+      ],
+      [
+        "gray",
+        0.094
+      ],
+      [
+        "black",
+        0.069
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3433_1798731664858_70.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 320",
+    "date": "2026-11-06",
+    "time": "01:00:38",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.327
+      ],
+      [
+        "white",
+        0.235
+      ],
+      [
+        "brown",
+        0.18
+      ],
+      [
+        "yellow",
+        0.088
+      ],
+      [
+        "forest",
+        0.045
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3434_1798731664858_71.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/4300s iso 64",
+    "date": "2026-11-06",
+    "time": "11:48:27",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.237
+      ],
+      [
+        "white",
+        0.221
+      ],
+      [
+        "brown",
+        0.192
+      ],
+      [
+        "gray",
+        0.125
+      ],
+      [
+        "red",
+        0.087
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3435_1798731664858_72.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/1800s iso 80",
+    "date": "2026-11-06",
+    "time": "12:02:13",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.499
+      ],
+      [
+        "brown",
+        0.182
+      ],
+      [
+        "orange",
+        0.121
+      ],
+      [
+        "gray",
+        0.102
+      ],
+      [
+        "red",
+        0.092
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3136_1798731664858_73.jpg",
+    "info": "NIKON Z 5 120mm f4 1/500s iso 125",
+    "date": "2026-11-06",
+    "time": "12:51:34",
+    "color": "gray",
+    "palette": [
+      [
+        "gray",
+        0.59
+      ],
+      [
+        "white",
+        0.275
+      ],
+      [
+        "navy",
+        0.034
+      ],
+      [
+        "red",
+        0.033
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3169_1798731664858_74.jpg",
+    "info": "NIKON Z 5 115mm f4 1/4000s iso 125",
+    "date": "2026-11-06",
+    "time": "14:08:57",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.368
+      ],
+      [
+        "green",
+        0.355
+      ],
+      [
+        "navy",
+        0.087
+      ],
+      [
+        "sky",
+        0.078
+      ],
+      [
+        "gray",
+        0.058
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3170_1798731664858_75.jpg",
+    "info": "NIKON Z 5 120mm f4 1/2500s iso 125",
+    "date": "2026-11-06",
+    "time": "14:09:12",
+    "color": "blue",
+    "palette": [
+      [
+        "sky",
+        0.608
+      ],
+      [
+        "gray",
+        0.095
+      ],
+      [
+        "black",
+        0.06
+      ],
+      [
+        "white",
+        0.056
+      ],
+      [
+        "orange",
+        0.056
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3440_1798731664858_76.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/6000s iso 80",
+    "date": "2026-11-06",
+    "time": "14:35:19",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.34
+      ],
+      [
+        "navy",
+        0.308
+      ],
+      [
+        "sky",
+        0.173
+      ],
+      [
+        "gray",
+        0.123
+      ],
+      [
+        "black",
+        0.032
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3442_1798731664858_77.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/1000s iso 80",
+    "date": "2026-11-06",
+    "time": "14:36:11",
+    "color": "blue",
+    "palette": [
+      [
+        "navy",
+        0.356
+      ],
+      [
+        "sky",
+        0.249
+      ],
+      [
+        "white",
+        0.192
+      ],
+      [
+        "gray",
+        0.123
+      ],
+      [
+        "purple",
+        0.038
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3444_1798731664858_78.jpg",
+    "info": "Apple iPhone 17 Pro 17mm f2.8 1/210s iso 40",
+    "date": "2026-11-06",
+    "time": "14:36:15",
+    "color": "blue",
+    "palette": [
+      [
+        "sky",
+        0.404
+      ],
+      [
+        "white",
+        0.295
+      ],
+      [
+        "navy",
+        0.142
+      ],
+      [
+        "gray",
+        0.084
+      ],
+      [
+        "sea",
+        0.075
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3454_1798731664858_79.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/2900s iso 80",
+    "date": "2026-11-06",
+    "time": "14:40:48",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.309
+      ],
+      [
+        "gray",
+        0.283
+      ],
+      [
+        "navy",
+        0.149
+      ],
+      [
+        "sky",
+        0.117
+      ],
+      [
+        "black",
+        0.058
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3176_1798731664858_80.jpg",
+    "info": "NIKON Z 5 120mm f4 1/1250s iso 125",
+    "date": "2026-11-06",
+    "time": "14:42:10",
+    "color": "blue",
+    "palette": [
+      [
+        "navy",
+        0.449
+      ],
+      [
+        "white",
+        0.254
+      ],
+      [
+        "gray",
+        0.166
+      ],
+      [
+        "black",
+        0.069
+      ],
+      [
+        "brown",
+        0.038
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3180_1798731664858_81.jpg",
+    "info": "NIKON Z 5 120mm f4 1/1600s iso 125",
+    "date": "2026-11-06",
+    "time": "14:42:21",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.452
+      ],
+      [
+        "gray",
+        0.187
+      ],
+      [
+        "navy",
+        0.18
+      ],
+      [
+        "black",
+        0.113
+      ],
+      [
+        "sky",
+        0.059
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3188_1798731664858_82.jpg",
+    "info": "NIKON Z 5 120mm f4 1/3200s iso 125",
+    "date": "2026-11-06",
+    "time": "14:42:42",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.519
+      ],
+      [
+        "gray",
+        0.352
+      ],
+      [
+        "navy",
+        0.035
+      ],
+      [
+        "black",
+        0.034
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3191_1798731664858_83.jpg",
+    "info": "NIKON Z 5 120mm f4 1/1600s iso 125",
+    "date": "2026-11-06",
+    "time": "14:43:42",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.369
+      ],
+      [
+        "sky",
+        0.292
+      ],
+      [
+        "navy",
+        0.17
+      ],
+      [
+        "gray",
+        0.071
+      ],
+      [
+        "brown",
+        0.037
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3455_1798731664858_84.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/3400s iso 100",
+    "date": "2026-11-06",
+    "time": "14:47:36",
+    "color": "gray",
+    "palette": [
+      [
+        "gray",
+        0.235
+      ],
+      [
+        "white",
+        0.139
+      ],
+      [
+        "red",
+        0.135
+      ],
+      [
+        "purple",
+        0.109
+      ],
+      [
+        "brown",
+        0.099
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3456_1798731664858_85.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/3800s iso 80",
+    "date": "2026-11-06",
+    "time": "14:47:37",
+    "color": "gray",
+    "palette": [
+      [
+        "gray",
+        0.264
+      ],
+      [
+        "white",
+        0.198
+      ],
+      [
+        "black",
+        0.129
+      ],
+      [
+        "orange",
+        0.115
+      ],
+      [
+        "brown",
+        0.078
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3457_1798731664858_86.jpg",
+    "info": "Apple iPhone 17 Pro 17mm f2.8 1/900s iso 20",
+    "date": "2026-11-06",
+    "time": "14:52:57",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.657
+      ],
+      [
+        "gray",
+        0.093
+      ],
+      [
+        "sky",
+        0.072
+      ],
+      [
+        "navy",
+        0.043
+      ],
+      [
+        "yellow",
+        0.034
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3458_1798731664858_87.jpg",
+    "info": "Apple iPhone 17 Pro 17mm f2.8 1/640s iso 50",
+    "date": "2026-11-06",
+    "time": "14:56:15",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.508
+      ],
+      [
+        "forest",
+        0.168
+      ],
+      [
+        "gray",
+        0.08
+      ],
+      [
+        "green",
+        0.057
+      ],
+      [
+        "brown",
+        0.049
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3200_1798731664858_88.jpg",
+    "info": "NIKON Z 5 64mm f4 1/250s iso 125",
+    "date": "2026-11-06",
+    "time": "15:20:40",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.341
+      ],
+      [
+        "brown",
+        0.255
+      ],
+      [
+        "yellow",
+        0.181
+      ],
+      [
+        "orange",
+        0.068
+      ],
+      [
+        "red",
+        0.045
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3460_1798731664858_89.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/2900s iso 80",
+    "date": "2026-11-06",
+    "time": "15:24:10",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.548
+      ],
+      [
+        "brown",
+        0.172
+      ],
+      [
+        "sky",
+        0.121
+      ],
+      [
+        "gray",
+        0.082
+      ],
+      [
+        "orange",
+        0.066
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3461_1798731664858_90.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/1400s iso 64",
+    "date": "2026-11-06",
+    "time": "15:24:24",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.66
+      ],
+      [
+        "orange",
+        0.15
+      ],
+      [
+        "gray",
+        0.143
+      ],
+      [
+        "brown",
+        0.035
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3464_1798731664858_91.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/640s iso 80",
+    "date": "2026-11-06",
+    "time": "15:26:21",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.514
+      ],
+      [
+        "gray",
+        0.163
+      ],
+      [
+        "red",
+        0.083
+      ],
+      [
+        "orange",
+        0.076
+      ],
+      [
+        "brown",
+        0.073
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3465_1798731664858_92.jpg",
+    "info": "Apple iPhone 17 Pro 17mm f2.8 1/120s iso 125",
+    "date": "2026-11-06",
+    "time": "15:32:43",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.33
+      ],
+      [
+        "brown",
+        0.169
+      ],
+      [
+        "red",
+        0.126
+      ],
+      [
+        "forest",
+        0.107
+      ],
+      [
+        "white",
+        0.084
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3466_1798731664858_93.jpg",
+    "info": "Apple iPhone 17 Pro 17mm f2.8 1/450s iso 50",
+    "date": "2026-11-06",
+    "time": "15:34:04",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.363
+      ],
+      [
+        "gray",
+        0.268
+      ],
+      [
+        "forest",
+        0.267
+      ],
+      [
+        "navy",
+        0.033
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3470_1798731664858_94.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 160",
+    "date": "2026-11-06",
+    "time": "16:37:24",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.43
+      ],
+      [
+        "white",
+        0.253
+      ],
+      [
+        "brown",
+        0.248
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3479_1798731664858_95.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/100s iso 80",
+    "date": "2026-11-06",
+    "time": "19:28:31",
+    "color": "blue",
+    "palette": [
+      [
+        "purple",
+        0.19
+      ],
+      [
+        "brown",
+        0.151
+      ],
+      [
+        "black",
+        0.133
+      ],
+      [
+        "red",
+        0.117
+      ],
+      [
+        "white",
+        0.079
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3480_1798731664858_96.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/125s iso 64",
+    "date": "2026-11-06",
+    "time": "19:41:38",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.278
+      ],
+      [
+        "brown",
+        0.178
+      ],
+      [
+        "yellow",
+        0.08
+      ],
+      [
+        "purple",
+        0.076
+      ],
+      [
+        "white",
+        0.074
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3482_1798731664858_97.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 100",
+    "date": "2026-11-06",
+    "time": "19:49:13",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.283
+      ],
+      [
+        "white",
+        0.247
+      ],
+      [
+        "brown",
+        0.199
+      ],
+      [
+        "yellow",
+        0.134
+      ],
+      [
+        "purple",
+        0.051
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3483_1798731664858_98.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/210s iso 64",
+    "date": "2026-11-06",
+    "time": "19:50:20",
+    "color": "black",
+    "palette": [
+      [
+        "black",
+        0.288
+      ],
+      [
+        "orange",
+        0.175
+      ],
+      [
+        "brown",
+        0.126
+      ],
+      [
+        "white",
+        0.106
+      ],
+      [
+        "gray",
+        0.068
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3489_1798731664858_99.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/90s iso 200",
+    "date": "2026-11-06",
+    "time": "20:01:33",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.142
+      ],
+      [
+        "purple",
+        0.116
+      ],
+      [
+        "gray",
+        0.115
+      ],
+      [
+        "black",
+        0.112
+      ],
+      [
+        "white",
+        0.098
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3490_1798731664858_100.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/50s iso 500",
+    "date": "2026-11-06",
+    "time": "20:31:54",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.411
+      ],
+      [
+        "red",
+        0.289
+      ],
+      [
+        "orange",
+        0.124
+      ],
+      [
+        "brown",
+        0.099
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3224_1798731664858_101.jpg",
+    "info": "NIKON Z 5 69mm f4 1/60s iso 400",
+    "date": "2026-11-06",
+    "time": "20:40:37",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.421
+      ],
+      [
+        "gray",
+        0.334
+      ],
+      [
+        "brown",
+        0.177
+      ],
+      [
+        "white",
+        0.032
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3225_1798731664858_102.jpg",
+    "info": "NIKON Z 5 57mm f4 1/25s iso 400",
+    "date": "2026-11-06",
+    "time": "21:23:41",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.373
+      ],
+      [
+        "black",
+        0.176
+      ],
+      [
+        "white",
+        0.163
+      ],
+      [
+        "brown",
+        0.12
+      ],
+      [
+        "gray",
+        0.097
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3226_1798731664858_103.jpg",
+    "info": "NIKON Z 5 77mm f4 1/20s iso 400",
+    "date": "2026-11-06",
+    "time": "21:23:44",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.278
+      ],
+      [
+        "black",
+        0.181
+      ],
+      [
+        "red",
+        0.17
+      ],
+      [
+        "white",
+        0.145
+      ],
+      [
+        "brown",
+        0.128
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3227_1798731664858_104.jpg",
+    "info": "NIKON Z 5 39mm f4 1/40s iso 400",
+    "date": "2026-11-06",
+    "time": "21:23:52",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.376
+      ],
+      [
+        "black",
+        0.194
+      ],
+      [
+        "brown",
+        0.152
+      ],
+      [
+        "orange",
+        0.145
+      ],
+      [
+        "gray",
+        0.089
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3228_1798731664858_105.jpg",
+    "info": "NIKON Z 5 80mm f4 1/60s iso 400",
+    "date": "2026-11-06",
+    "time": "21:41:43",
+    "color": "gray",
+    "palette": [
+      [
+        "gray",
+        0.313
+      ],
+      [
+        "orange",
+        0.214
+      ],
+      [
+        "brown",
+        0.149
+      ],
+      [
+        "white",
+        0.117
+      ],
+      [
+        "purple",
+        0.054
+      ]
+    ],
+    "light": "mid",
+    "hidden": true
+  },
+  {
+    "filename": "DSC_3229_1798731664858_106.jpg",
+    "info": "NIKON Z 5 63mm f4 1/30s iso 400",
+    "date": "2026-11-06",
+    "time": "22:04:35",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.407
+      ],
+      [
+        "red",
+        0.208
+      ],
+      [
+        "yellow",
+        0.099
+      ],
+      [
+        "orange",
+        0.064
+      ],
+      [
+        "gray",
+        0.06
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3491_1798731664858_107.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 200",
+    "date": "2026-11-06",
+    "time": "22:05:27",
+    "color": "warm",
+    "palette": [
+      [
+        "red",
+        0.275
+      ],
+      [
+        "orange",
+        0.245
+      ],
+      [
+        "yellow",
+        0.238
+      ],
+      [
+        "white",
+        0.128
+      ],
+      [
+        "forest",
+        0.069
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3493_1798731664858_108.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/120s iso 80",
+    "date": "2026-11-07",
+    "time": "12:24:06",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.312
+      ],
+      [
+        "brown",
+        0.293
+      ],
+      [
+        "white",
+        0.232
+      ],
+      [
+        "gray",
+        0.049
+      ],
+      [
+        "yellow",
+        0.038
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3494_1798731664858_109.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/120s iso 125",
+    "date": "2026-11-07",
+    "time": "12:24:08",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.667
+      ],
+      [
+        "brown",
+        0.193
+      ],
+      [
+        "white",
+        0.117
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3495_1798731664858_110.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/120s iso 64",
+    "date": "2026-11-07",
+    "time": "12:24:13",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.485
+      ],
+      [
+        "yellow",
+        0.182
+      ],
+      [
+        "white",
+        0.124
+      ],
+      [
+        "brown",
+        0.1
+      ],
+      [
+        "gray",
+        0.03
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3497_1798731664858_111.jpg",
+    "info": "Apple iPhone 17 Pro 17mm f2.8 1/640s iso 50",
+    "date": "2026-11-07",
+    "time": "12:57:33",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.298
+      ],
+      [
+        "white",
+        0.265
+      ],
+      [
+        "brown",
+        0.118
+      ],
+      [
+        "gray",
+        0.117
+      ],
+      [
+        "yellow",
+        0.091
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3500_1798731664858_112.jpg",
+    "info": "Apple iPhone 17 Pro 2mm f2.2 1/500s iso 40",
+    "date": "2026-11-07",
+    "time": "13:17:16",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.413
+      ],
+      [
+        "sky",
+        0.151
+      ],
+      [
+        "navy",
+        0.128
+      ],
+      [
+        "red",
+        0.118
+      ],
+      [
+        "purple",
+        0.071
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3502_1798731664858_113.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 100",
+    "date": "2026-11-07",
+    "time": "13:39:13",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.351
+      ],
+      [
+        "gray",
+        0.136
+      ],
+      [
+        "red",
+        0.125
+      ],
+      [
+        "yellow",
+        0.092
+      ],
+      [
+        "brown",
+        0.059
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3503_1798731664858_114.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 250",
+    "date": "2026-11-07",
+    "time": "14:01:58",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.515
+      ],
+      [
+        "yellow",
+        0.251
+      ],
+      [
+        "red",
+        0.069
+      ],
+      [
+        "brown",
+        0.068
+      ],
+      [
+        "forest",
+        0.039
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3504_1798731664858_115.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/100s iso 200",
+    "date": "2026-11-07",
+    "time": "18:04:57",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.214
+      ],
+      [
+        "white",
+        0.184
+      ],
+      [
+        "yellow",
+        0.142
+      ],
+      [
+        "gray",
+        0.123
+      ],
+      [
+        "brown",
+        0.112
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3505_1798731664858_116.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/35s iso 640",
+    "date": "2026-11-07",
+    "time": "18:22:28",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.358
+      ],
+      [
+        "white",
+        0.227
+      ],
+      [
+        "orange",
+        0.164
+      ],
+      [
+        "forest",
+        0.087
+      ],
+      [
+        "yellow",
+        0.047
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3507_1798731664858_117.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/50s iso 200",
+    "date": "2026-11-07",
+    "time": "20:08:58",
+    "color": "white",
+    "palette": [
+      [
+        "white",
+        0.683
+      ],
+      [
+        "brown",
+        0.111
+      ],
+      [
+        "gray",
+        0.077
+      ],
+      [
+        "orange",
+        0.05
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
+  },
+  {
+    "filename": "IMG_3511_1798731664858_118.jpg",
+    "info": "Apple iPhone 17 Pro 7mm f1.8 1/60s iso 800",
+    "date": "2026-11-07",
+    "time": "23:06:44",
+    "color": "warm",
+    "palette": [
+      [
+        "orange",
+        0.389
+      ],
+      [
+        "white",
+        0.214
+      ],
+      [
+        "brown",
+        0.155
+      ],
+      [
+        "gray",
+        0.082
+      ],
+      [
+        "black",
+        0.064
+      ]
+    ],
+    "light": "bright",
+    "hidden": true
   }
 ]
