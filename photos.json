@@ -18,7 +18,8 @@
         0.052
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_0706.jpeg",
@@ -39,7 +40,8 @@
         0.076
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_0888.jpeg",
@@ -68,7 +70,8 @@
         0.037
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_0885.jpeg",
@@ -97,7 +100,8 @@
         0.079
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_1234.jpeg",
@@ -126,7 +130,8 @@
         0.061
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_1254.jpeg",
@@ -155,7 +160,8 @@
         0.03
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_1293.jpeg",
@@ -184,7 +190,8 @@
         0.032
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_1374.jpeg",
@@ -213,7 +220,8 @@
         0.084
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_1381.jpeg",
@@ -242,7 +250,8 @@
         0.035
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_1500.jpeg",
@@ -267,7 +276,8 @@
         0.037
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_1132.jpeg",
@@ -296,7 +306,8 @@
         0.075
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_0903.jpeg",
@@ -317,7 +328,8 @@
         0.112
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_0945.jpeg",
@@ -334,7 +346,8 @@
         0.4
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_0731.jpeg",
@@ -355,7 +368,8 @@
         0.094
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_0637.jpeg",
@@ -384,7 +398,8 @@
         0.034
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "IMG_4122.jpeg",
@@ -405,7 +420,8 @@
         0.082
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "IMG_4123.jpeg",
@@ -426,7 +442,8 @@
         0.067
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "IMG_4124.jpeg",
@@ -443,7 +460,8 @@
         0.454
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "IMG_4125.jpeg",
@@ -464,7 +482,8 @@
         0.04
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "IMG_4126.jpeg",
@@ -489,7 +508,8 @@
         0.033
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "IMG_4127.jpeg",
@@ -518,7 +538,8 @@
         0.059
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "IMG_4128.jpeg",
@@ -539,7 +560,8 @@
         0.038
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "IMG_4204.jpeg",
@@ -568,7 +590,8 @@
         0.036
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4205.jpeg",
@@ -597,7 +620,8 @@
         0.033
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4206.jpeg",
@@ -622,7 +646,8 @@
         0.04
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4208.jpeg",
@@ -651,7 +676,8 @@
         0.066
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4209.jpeg",
@@ -680,7 +706,8 @@
         0.089
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4401.jpeg",
@@ -705,7 +732,8 @@
         0.081
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4402.jpeg",
@@ -726,7 +754,8 @@
         0.069
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4404.jpeg",
@@ -755,7 +784,8 @@
         0.087
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4406.jpeg",
@@ -784,7 +814,8 @@
         0.124
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4407.jpeg",
@@ -813,7 +844,8 @@
         0.047
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4408.jpeg",
@@ -834,7 +866,8 @@
         0.22
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4409.jpeg",
@@ -863,7 +896,8 @@
         0.035
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4410.jpeg",
@@ -892,7 +926,8 @@
         0.044
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "IMG_4412.jpeg",
@@ -917,7 +952,8 @@
         0.035
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1766.jpeg",
@@ -938,7 +974,8 @@
         0.047
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1767.jpeg",
@@ -963,7 +1000,8 @@
         0.043
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1770.jpeg",
@@ -976,7 +1014,8 @@
         0.954
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1776.jpeg",
@@ -997,7 +1036,8 @@
         0.038
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1791.jpeg",
@@ -1014,7 +1054,8 @@
         0.041
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1780.jpeg",
@@ -1035,7 +1076,8 @@
         0.078
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1797.jpeg",
@@ -1060,7 +1102,8 @@
         0.12
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1819.jpeg",
@@ -1089,7 +1132,8 @@
         0.088
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1832.jpeg",
@@ -1118,7 +1162,8 @@
         0.052
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1836.jpeg",
@@ -1143,7 +1188,8 @@
         0.03
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_test.jpg",
@@ -1172,7 +1218,8 @@
         0.067
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.498
   },
   {
     "filename": "DSC_0825.jpg",
@@ -1193,7 +1240,8 @@
         0.068
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_0637.jpg",
@@ -1210,7 +1258,8 @@
         0.44
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0687.jpg",
@@ -1239,7 +1288,8 @@
         0.051
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_0770.jpg",
@@ -1268,7 +1318,8 @@
         0.031
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0693.jpg",
@@ -1289,7 +1340,8 @@
         0.176
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0768.jpg",
@@ -1318,7 +1370,8 @@
         0.04
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0629_1769879274483.jpg",
@@ -1347,7 +1400,8 @@
         0.066
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0643_1769879277148.jpg",
@@ -1376,7 +1430,8 @@
         0.098
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0675_1769879279259.jpg",
@@ -1405,7 +1460,8 @@
         0.074
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0682_1769879281593.jpg",
@@ -1434,7 +1490,8 @@
         0.096
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0776_1769879284033.jpg",
@@ -1463,7 +1520,8 @@
         0.035
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_0780_1769879285847.jpg",
@@ -1480,7 +1538,8 @@
         0.077
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_0095_1769882280475.jpg",
@@ -1509,7 +1568,8 @@
         0.051
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0167_1769882282577.jpg",
@@ -1530,7 +1590,8 @@
         0.276
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0178_1769882284344.jpg",
@@ -1559,7 +1620,8 @@
         0.099
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0237_1769882285710.jpg",
@@ -1588,7 +1650,8 @@
         0.068
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0360_1769882287773.jpg",
@@ -1617,7 +1680,8 @@
         0.064
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0443_1769882289647.jpg",
@@ -1646,7 +1710,8 @@
         0.055
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0445_1769882291122.jpg",
@@ -1663,7 +1728,8 @@
         0.082
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0456_1769882293039.jpg",
@@ -1684,7 +1750,8 @@
         0.255
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0510_1769882294741.jpg",
@@ -1709,7 +1776,8 @@
         0.111
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0524_1769882296049.jpg",
@@ -1722,7 +1790,8 @@
         0.983
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0546_1769882297198.jpg",
@@ -1747,7 +1816,8 @@
         0.043
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.499
   },
   {
     "filename": "DSC_0859_1769883338751.jpg",
@@ -1772,7 +1842,8 @@
         0.042
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_0905_1769883340516.jpg",
@@ -1789,7 +1860,8 @@
         0.192
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.871
   },
   {
     "filename": "DSC_0924_1769883341899.jpg",
@@ -1810,7 +1882,8 @@
         0.157
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_0925_1769883344001.jpg",
@@ -1827,7 +1900,8 @@
         0.166
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_0955_1769883345947.jpg",
@@ -1856,7 +1930,8 @@
         0.044
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1061_1769930816328.jpg",
@@ -1885,7 +1960,8 @@
         0.058
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1062_1769930818302.jpg",
@@ -1914,7 +1990,8 @@
         0.057
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1065_1769930820276.jpg",
@@ -1939,7 +2016,8 @@
         0.071
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1067_1769930822122.jpg",
@@ -1968,7 +2046,8 @@
         0.053
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1074_1769930824140.jpg",
@@ -1997,7 +2076,8 @@
         0.053
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1094_1769930826161.jpg",
@@ -2026,7 +2106,8 @@
         0.033
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_1111_1769930828074.jpg",
@@ -2055,7 +2136,8 @@
         0.111
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1124_1769930829641.jpg",
@@ -2084,7 +2166,8 @@
         0.084
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_0640_1770190316873.jpg",
@@ -2105,7 +2188,8 @@
         0.172
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 0.668
   },
   {
     "filename": "DSC_1169_1772453697035.jpg",
@@ -2134,7 +2218,8 @@
         0.058
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1172_1772453699509.jpg",
@@ -2163,7 +2248,8 @@
         0.076
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1185_1772453702147.jpg",
@@ -2188,7 +2274,8 @@
         0.041
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1186_1772453704472.jpg",
@@ -2217,7 +2304,8 @@
         0.084
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1190_1772453706085.jpg",
@@ -2246,7 +2334,8 @@
         0.057
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1203_1772453708233.jpg",
@@ -2271,7 +2360,8 @@
         0.049
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1211_1772453710215.jpg",
@@ -2300,7 +2390,8 @@
         0.031
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1215_1772453712930.jpg",
@@ -2329,7 +2420,8 @@
         0.034
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1217_1772453715453.jpg",
@@ -2354,7 +2446,8 @@
         0.064
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1228_1772453717725.jpg",
@@ -2383,7 +2476,8 @@
         0.059
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1238_1772453719980.jpg",
@@ -2412,7 +2506,8 @@
         0.085
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1250_1772453723336.jpg",
@@ -2441,7 +2536,8 @@
         0.078
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1252_1772453725783.jpg",
@@ -2470,7 +2566,8 @@
         0.09
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1325_1772453729477.jpg",
@@ -2499,7 +2596,8 @@
         0.061
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1330_1772453732422.jpg",
@@ -2528,7 +2626,8 @@
         0.054
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1337_1772453735702.jpg",
@@ -2557,7 +2656,8 @@
         0.031
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1340_1772453738937.jpg",
@@ -2582,7 +2682,8 @@
         0.04
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1351_1772453741709.jpg",
@@ -2611,7 +2712,8 @@
         0.046
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1378_1772453745055.jpg",
@@ -2640,7 +2742,8 @@
         0.037
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1404_1772453747963.jpg",
@@ -2669,7 +2772,8 @@
         0.036
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1426_1772453751215.jpg",
@@ -2686,7 +2790,8 @@
         0.095
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1439_1772453753492.jpg",
@@ -2711,7 +2816,8 @@
         0.035
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1482_1772453756259.jpg",
@@ -2740,7 +2846,8 @@
         0.045
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1549_1772453759554.jpg",
@@ -2769,7 +2876,8 @@
         0.081
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1568_1772453762704.jpg",
@@ -2794,7 +2902,8 @@
         0.147
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1569_1772453766146.jpg",
@@ -2823,7 +2932,8 @@
         0.072
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1629_1772453769458.jpg",
@@ -2852,7 +2962,8 @@
         0.086
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1641_1772453775724.jpg",
@@ -2881,7 +2992,8 @@
         0.057
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1699_1772453778924.jpg",
@@ -2910,7 +3022,8 @@
         0.066
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1755_1775318453922.jpg",
@@ -2939,7 +3052,8 @@
         0.07
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1776_1775318457082.jpg",
@@ -2968,7 +3082,8 @@
         0.064
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1873_1775381912004.jpg",
@@ -2993,7 +3108,8 @@
         0.066
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1870_1775383182426.jpg",
@@ -3018,7 +3134,8 @@
         0.057
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1846_1775384557014.jpg",
@@ -3047,7 +3164,8 @@
         0.081
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1847_1775384559624.jpg",
@@ -3072,7 +3190,8 @@
         0.032
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1848_1775384561971.jpg",
@@ -3101,7 +3220,8 @@
         0.033
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1856_1775384564610.jpg",
@@ -3130,7 +3250,8 @@
         0.094
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1861_1775384566966.jpg",
@@ -3155,7 +3276,8 @@
         0.033
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1862_1775384568892.jpg",
@@ -3184,7 +3306,8 @@
         0.035
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2018_1779447828265.jpg",
@@ -3213,7 +3336,8 @@
         0.059
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2026_1779447831767.jpg",
@@ -3242,7 +3366,8 @@
         0.08
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1915_1779448957781.jpg",
@@ -3271,7 +3396,8 @@
         0.037
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1930_1779448961133.jpg",
@@ -3300,7 +3426,8 @@
         0.078
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1931_1779448964020.jpg",
@@ -3329,7 +3456,8 @@
         0.077
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1932_1779448967488.jpg",
@@ -3358,7 +3486,8 @@
         0.03
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1944_1779448972255.jpg",
@@ -3383,7 +3512,8 @@
         0.035
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1945_1779448976416.jpg",
@@ -3412,7 +3542,8 @@
         0.037
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1946_1779448980404.jpg",
@@ -3433,7 +3564,8 @@
         0.063
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1947_1779448983936.jpg",
@@ -3462,7 +3594,8 @@
         0.09
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1950_1779448987125.jpg",
@@ -3487,7 +3620,8 @@
         0.137
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1953_1779448990105.jpg",
@@ -3512,7 +3646,8 @@
         0.103
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1961_1779448992706.jpg",
@@ -3541,7 +3676,8 @@
         0.05
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1964_1779448995395.jpg",
@@ -3570,7 +3706,8 @@
         0.031
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 0.563
   },
   {
     "filename": "DSC_1965_1779448998422.jpg",
@@ -3599,7 +3736,8 @@
         0.06
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1968_1779449001036.jpg",
@@ -3628,7 +3766,8 @@
         0.071
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1971_1779449004781.jpg",
@@ -3653,7 +3792,8 @@
         0.042
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1979_1779449008754.jpg",
@@ -3682,7 +3822,8 @@
         0.075
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1982_1779449012527.jpg",
@@ -3711,7 +3852,8 @@
         0.075
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1985_1779449017064.jpg",
@@ -3736,7 +3878,8 @@
         0.07
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_1987_1779449021447.jpg",
@@ -3757,7 +3900,8 @@
         0.055
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2001_1779449025331.jpg",
@@ -3782,7 +3926,8 @@
         0.045
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSCF0058_1787541107212.jpg",
@@ -3811,7 +3956,8 @@
         0.054
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0059_1787541455750.jpg",
@@ -3840,7 +3986,8 @@
         0.068
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.501
   },
   {
     "filename": "DSCF0063_1787952758613.jpg",
@@ -3857,7 +4004,8 @@
         0.044
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.776
   },
   {
     "filename": "DSCF0065_1787952761601.jpg",
@@ -3878,7 +4026,8 @@
         0.243
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSCF0066_1787952764365.jpg",
@@ -3907,7 +4056,8 @@
         0.042
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2058_1790286745016_0.jpg",
@@ -3929,7 +4079,8 @@
         0.121
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2069_1790286748173_1.jpg",
@@ -3958,7 +4109,8 @@
         0.094
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2093_1790286750903_2.jpg",
@@ -3983,7 +4135,8 @@
         0.036
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2119_1790286753516_3.jpg",
@@ -4012,7 +4165,8 @@
         0.062
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2135_1790286756538_4.jpg",
@@ -4041,7 +4195,8 @@
         0.06
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.779
   },
   {
     "filename": "DSC_2150_1790286758008_5.jpg",
@@ -4070,7 +4225,8 @@
         0.078
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2151_1790286760104_6.jpg",
@@ -4099,7 +4255,8 @@
         0.062
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2170_1790286762961_7.jpg",
@@ -4128,7 +4285,8 @@
         0.037
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2180_1790286764840_8.jpg",
@@ -4157,7 +4315,8 @@
         0.037
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2219_1790286766883_9.jpg",
@@ -4178,7 +4337,8 @@
         0.06
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2243_1790286768944_10.jpg",
@@ -4195,7 +4355,8 @@
         0.118
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2279_1790286770516_11.jpg",
@@ -4216,7 +4377,8 @@
         0.056
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2340_1790286772645_12.jpg",
@@ -4245,7 +4407,8 @@
         0.083
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2392_1790286775341_13.jpg",
@@ -4274,7 +4437,8 @@
         0.109
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2402_1790286777733_14.jpg",
@@ -4295,7 +4459,8 @@
         0.145
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2419_1790286779494_15.jpg",
@@ -4324,7 +4489,8 @@
         0.059
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2431_1790286782213_16.jpg",
@@ -4353,7 +4519,8 @@
         0.074
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2438_1790286784546_17.jpg",
@@ -4378,7 +4545,8 @@
         0.046
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2457_1790286786588_18.jpg",
@@ -4407,7 +4575,8 @@
         0.063
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2465_1790286788458_19.jpg",
@@ -4436,7 +4605,8 @@
         0.091
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 0.563
   },
   {
     "filename": "DSC_2468_1790286791531_20.jpg",
@@ -4465,7 +4635,8 @@
         0.092
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2482_1790286794413_21.jpg",
@@ -4494,7 +4665,8 @@
         0.076
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSCF0085_1790286796671_22.jpg",
@@ -4523,7 +4695,8 @@
         0.052
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 0.564
   },
   {
     "filename": "DSCF0086_1790286799133_23.jpg",
@@ -4552,7 +4725,8 @@
         0.097
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.776
   },
   {
     "filename": "DSCF0087_1790286802143_24.jpg",
@@ -4581,7 +4755,8 @@
         0.048
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 0.564
   },
   {
     "filename": "DSCF0089_1790286804774_25.jpg",
@@ -4610,7 +4785,8 @@
         0.102
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.776
   },
   {
     "filename": "DSCF0090_1790286807551_26.jpg",
@@ -4639,7 +4815,8 @@
         0.109
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.776
   },
   {
     "filename": "DSCF0109_1790286810068_27.jpg",
@@ -4664,7 +4841,8 @@
         0.055
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0126_1790286811527_28.jpg",
@@ -4693,7 +4871,8 @@
         0.069
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0130_1790286813873_29.jpg",
@@ -4710,7 +4889,8 @@
         0.341
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0140_1790286815496_30.jpg",
@@ -4739,7 +4919,8 @@
         0.069
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0223_1790286817479_31.jpg",
@@ -4768,7 +4949,8 @@
         0.06
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0224_1790286819005_32.jpg",
@@ -4797,7 +4979,8 @@
         0.034
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0244_1790286821035_33.jpg",
@@ -4814,7 +4997,8 @@
         0.416
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0260_1790286822446_34.jpg",
@@ -4843,7 +5027,8 @@
         0.033
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0262_1790286825003_35.jpg",
@@ -4872,7 +5057,8 @@
         0.083
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0264_1790286826792_36.jpg",
@@ -4901,7 +5087,8 @@
         0.031
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0265_1790286828246_37.jpg",
@@ -4930,7 +5117,8 @@
         0.084
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0299_1790286830175_38.jpg",
@@ -4959,7 +5147,8 @@
         0.039
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0305_1790286831775_39.jpg",
@@ -4988,7 +5177,8 @@
         0.038
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0313_1790286834171_40.jpg",
@@ -5017,7 +5207,8 @@
         0.03
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0316_1790286837238_41.jpg",
@@ -5034,7 +5225,8 @@
         0.382
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 0.667
   },
   {
     "filename": "DSCF0334_1790514108576_0.jpg",
@@ -5063,7 +5255,8 @@
         0.087
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0336_1790514111732_1.jpg",
@@ -5092,7 +5285,8 @@
         0.066
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0340_1790514114450_2.jpg",
@@ -5121,7 +5315,8 @@
         0.039
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0345_1790514116693_3.jpg",
@@ -5150,7 +5345,8 @@
         0.043
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0393_1790514118822_4.jpg",
@@ -5179,7 +5375,8 @@
         0.056
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0421_1790514120600_5.jpg",
@@ -5204,7 +5401,8 @@
         0.045
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0428_1790514123090_6.jpg",
@@ -5233,7 +5431,8 @@
         0.067
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0438_1792976521321_0.jpg",
@@ -5264,7 +5463,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0447_1792976521321_1.jpg",
@@ -5294,7 +5494,8 @@
         0.07
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 0.667
   },
   {
     "filename": "DSCF0464_1792976521321_2.jpg",
@@ -5324,7 +5525,8 @@
         0.074
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0465_1792976521321_3.jpg",
@@ -5354,7 +5556,8 @@
         0.068
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0474_1792976521321_4.jpg",
@@ -5380,7 +5583,8 @@
         0.102
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0482_1792976521321_5.jpg",
@@ -5407,7 +5611,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.5
   },
   {
     "filename": "DSC_2497_1792976521321_6.jpg",
@@ -5437,7 +5642,8 @@
         0.135
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2509_1792976521321_7.jpg",
@@ -5467,7 +5673,8 @@
         0.098
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2517_1792976521321_8.jpg",
@@ -5497,7 +5704,8 @@
         0.044
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2521_1792976521321_9.jpg",
@@ -5519,7 +5727,8 @@
         0.202
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2546_1792976521321_10.jpg",
@@ -5545,7 +5754,8 @@
         0.038
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2555_1792976521321_11.jpg",
@@ -5575,7 +5785,8 @@
         0.102
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2559_1792976521321_12.jpg",
@@ -5605,7 +5816,8 @@
         0.038
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2574_1792976521321_13.jpg",
@@ -5635,7 +5847,8 @@
         0.081
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2586-Topaz-Sharpen-Auto-Denoise_1792976521321_14.jpg",
@@ -5661,7 +5874,8 @@
         0.034
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2588_1792976521321_15.jpg",
@@ -5683,7 +5897,8 @@
         0.032
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2594_1792976521321_16.jpg",
@@ -5713,7 +5928,8 @@
         0.068
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.866
   },
   {
     "filename": "DSC_2604_1792976521321_17.jpg",
@@ -5735,7 +5951,8 @@
         0.072
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSCF0483_1792976521321_18.jpg",
@@ -5761,7 +5978,8 @@
         0.036
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_2642_1792976521321_19.jpg",
@@ -5791,7 +6009,8 @@
         0.109
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2648_1792976521321_20.jpg",
@@ -5821,7 +6040,8 @@
         0.08
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2654_1792976521321_21.jpg",
@@ -5851,7 +6071,8 @@
         0.09
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSCF0500_1792976521321_22.jpg",
@@ -5882,7 +6103,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0506_1792976521321_23.jpg",
@@ -5912,7 +6134,8 @@
         0.057
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0515_1792976521321_24.jpg",
@@ -5942,7 +6165,8 @@
         0.034
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0516_1792976521321_25.jpg",
@@ -5972,7 +6196,8 @@
         0.088
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0521_1792976521321_26.jpg",
@@ -5995,7 +6220,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0525_1792976521321_27.jpg",
@@ -6025,7 +6251,8 @@
         0.093
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0526_1792976521321_28.jpg",
@@ -6055,7 +6282,8 @@
         0.033
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0529_1792976521321_29.jpg",
@@ -6078,7 +6306,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.5
   },
   {
     "filename": "DSC_2740_1792976521321_30.jpg",
@@ -6108,7 +6337,8 @@
         0.067
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2754_1792976521321_31.jpg",
@@ -6138,7 +6368,8 @@
         0.04
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2758_1792976521321_32.jpg",
@@ -6164,7 +6395,8 @@
         0.059
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 0.563
   },
   {
     "filename": "DSC_2767_1792976521321_33.jpg",
@@ -6194,7 +6426,8 @@
         0.089
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSCF0531_1792976521321_34.jpg",
@@ -6221,7 +6454,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.5
   },
   {
     "filename": "DSC_2776_1792976521321_35.jpg",
@@ -6251,7 +6485,8 @@
         0.089
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 0.563
   },
   {
     "filename": "DSC_2805_1792976521321_36.jpg",
@@ -6281,7 +6516,8 @@
         0.077
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 0.563
   },
   {
     "filename": "DSCF0536_1792976521321_37.jpg",
@@ -6311,7 +6547,8 @@
         0.063
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.5
   },
   {
     "filename": "DSC_2813_1792976521321_38.jpg",
@@ -6341,7 +6578,8 @@
         0.062
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSCF0539_1792976521321_39.jpg",
@@ -6372,7 +6610,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.5
   },
   {
     "filename": "DSC_2827_1792976521321_40.jpg",
@@ -6402,7 +6641,8 @@
         0.042
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 0.563
   },
   {
     "filename": "DSC_2853_1792976521321_41.jpg",
@@ -6432,7 +6672,8 @@
         0.035
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2855_1792976521321_42.jpg",
@@ -6462,7 +6703,8 @@
         0.068
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2859_1792976521321_43.jpg",
@@ -6492,7 +6734,8 @@
         0.044
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_2862_1792976521321_44.jpg",
@@ -6522,7 +6765,8 @@
         0.034
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSCF0550_1792976521321_45.jpg",
@@ -6544,7 +6788,8 @@
         0.16
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.5
   },
   {
     "filename": "DSCF0479_1793585004536_0.jpg",
@@ -6567,7 +6812,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.5
   },
   {
     "filename": "KakaoTalk_20261102_110423268_1793585103898_0.jpg",
@@ -6598,7 +6844,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "P4zEz17i2GeF5QlJ8gMpBTzJD9fJYRraZN6FNuoAg7cnt57W_y6P33c8t520QP6bhzihN1ZVQiph0uR1f3mnjQ_1793590610603_0.jpg",
@@ -6629,7 +6876,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.393
   },
   {
     "filename": "KakaoTalk_20261102_130202860_1793592234354_0.jpg",
@@ -6660,7 +6908,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "KakaoTalk_20261102_135520173_1793595340720_0.jpg",
@@ -6691,7 +6940,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "DSCF0531_1793595852463_0.jpg",
@@ -6718,7 +6968,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.5
   },
   {
     "filename": "DSC_2993_1795959540938_0.jpg",
@@ -6748,7 +6999,8 @@
         0.044
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.793
   },
   {
     "filename": "DSC_2975_1795959540938_1.jpg",
@@ -6770,7 +7022,8 @@
         0.041
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3009_1795959540938_2.jpg",
@@ -6800,7 +7053,8 @@
         0.115
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3031_1795959540938_3.jpg",
@@ -6830,7 +7084,8 @@
         0.069
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3042_1795959540938_4.jpg",
@@ -6852,7 +7107,8 @@
         0.188
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3045_1795959540938_5.jpg",
@@ -6882,7 +7138,8 @@
         0.127
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 0.563
   },
   {
     "filename": "DSC_3053_1795959540938_6.jpg",
@@ -6904,7 +7161,8 @@
         0.034
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 0.555
   },
   {
     "filename": "DSC_3056_1795959540938_7.jpg",
@@ -6934,7 +7192,8 @@
         0.035
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3093_1795959540938_8.jpg",
@@ -6956,7 +7215,8 @@
         0.134
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3106_1795959540938_9.jpg",
@@ -6986,7 +7246,8 @@
         0.041
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.628
   },
   {
     "filename": "DSC_3125_1795959540938_10.jpg",
@@ -7016,7 +7277,8 @@
         0.111
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.901
   },
   {
     "filename": "DSC_3128_1795959540938_11.jpg",
@@ -7046,7 +7308,8 @@
         0.037
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3130_1795959540938_12.jpg",
@@ -7076,7 +7339,8 @@
         0.126
       ]
     ],
-    "light": "mid"
+    "light": "mid",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3135_1795959540938_13.jpg",
@@ -7106,7 +7370,8 @@
         0.059
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3154_1795959540938_14.jpg",
@@ -7136,7 +7401,8 @@
         0.032
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.55
   },
   {
     "filename": "DSC_3193_1795960007076_0.jpg",
@@ -7158,7 +7424,8 @@
         0.063
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3556_1798730083963_0.jpg",
@@ -7184,7 +7451,8 @@
         0.056
       ]
     ],
-    "light": "bright"
+    "light": "bright",
+    "ratio": 0.778
   },
   {
     "filename": "DSC_3584_1798730083963_1.jpg",
@@ -7214,7 +7482,8 @@
         0.052
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 1.672
   },
   {
     "filename": "DSC_3589_1798730083963_2.jpg",
@@ -7240,7 +7509,8 @@
         0.092
       ]
     ],
-    "light": "dark"
+    "light": "dark",
+    "ratio": 0.563
   },
   {
     "filename": "IMG_3303_1798731664858_0.jpg",
@@ -7271,7 +7541,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3306_1798731664858_1.jpg",
@@ -7302,7 +7573,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3307_1798731664858_2.jpg",
@@ -7329,7 +7601,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3309_1798731664858_3.jpg",
@@ -7356,7 +7629,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3310_1798731664858_4.jpg",
@@ -7387,7 +7661,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3311_1798731664858_5.jpg",
@@ -7418,7 +7693,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3313_1798731664858_6.jpg",
@@ -7449,7 +7725,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3318_1798731664858_7.jpg",
@@ -7472,7 +7749,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3319_1798731664858_8.jpg",
@@ -7503,7 +7781,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3323_1798731664858_9.jpg",
@@ -7534,7 +7813,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3324_1798731664858_10.jpg",
@@ -7565,7 +7845,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3325_1798731664858_11.jpg",
@@ -7596,7 +7877,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3326_1798731664858_12.jpg",
@@ -7627,7 +7909,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3333_1798731664858_13.jpg",
@@ -7654,7 +7937,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3334_1798731664858_14.jpg",
@@ -7685,7 +7969,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "DSC_3000_1798731664858_15.jpg",
@@ -7716,7 +8001,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3002_1798731664858_16.jpg",
@@ -7747,7 +8033,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "IMG_3343_1798731664858_17.jpg",
@@ -7778,7 +8065,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3344_1798731664858_18.jpg",
@@ -7801,7 +8089,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3346_1798731664858_19.jpg",
@@ -7832,7 +8121,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3349_1798731664858_20.jpg",
@@ -7863,7 +8153,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "DSC_3005_1798731664858_21.jpg",
@@ -7890,7 +8181,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3007_1798731664858_22.jpg",
@@ -7921,7 +8213,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3038_1798731664858_23.jpg",
@@ -7952,7 +8245,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3039_1798731664858_24.jpg",
@@ -7979,7 +8273,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "IMG_3353_1798731664858_25.jpg",
@@ -8010,7 +8305,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3354_1798731664858_26.jpg",
@@ -8041,7 +8337,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3355_1798731664858_27.jpg",
@@ -8072,7 +8369,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3356_1798731664858_28.jpg",
@@ -8103,7 +8401,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3357_1798731664858_29.jpg",
@@ -8134,7 +8433,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3359_1798731664858_30.jpg",
@@ -8165,7 +8465,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "DSC_3060_1798731664858_31.jpg",
@@ -8196,7 +8497,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3061_1798731664858_32.jpg",
@@ -8227,7 +8529,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.563
   },
   {
     "filename": "IMG_3362_1798731664858_33.jpg",
@@ -8250,7 +8553,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3364_1798731664858_34.jpg",
@@ -8281,7 +8585,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "DSC_3065_1798731664858_35.jpg",
@@ -8304,7 +8609,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.563
   },
   {
     "filename": "IMG_3365_1798731664858_36.jpg",
@@ -8335,7 +8641,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "DSC_3066_1798731664858_37.jpg",
@@ -8366,7 +8673,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3067_1798731664858_38.jpg",
@@ -8397,7 +8705,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3068_1798731664858_39.jpg",
@@ -8428,7 +8737,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3071_1798731664858_40.jpg",
@@ -8459,7 +8769,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3082_1798731664858_41.jpg",
@@ -8490,7 +8801,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3084_1798731664858_42.jpg",
@@ -8521,7 +8833,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.661
   },
   {
     "filename": "DSC_3087_1798731664858_43.jpg",
@@ -8552,7 +8865,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "IMG_3374_1798731664858_44.jpg",
@@ -8583,7 +8897,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3375_1798731664858_45.jpg",
@@ -8610,7 +8925,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "DSC_3089_1798731664858_46.jpg",
@@ -8641,7 +8957,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.563
   },
   {
     "filename": "DSC_3092_1798731664858_47.jpg",
@@ -8668,7 +8985,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.563
   },
   {
     "filename": "DSC_3094_1798731664858_48.jpg",
@@ -8699,7 +9017,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.563
   },
   {
     "filename": "IMG_3376_1798731664858_49.jpg",
@@ -8730,7 +9049,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.182
   },
   {
     "filename": "DSC_3096_1798731664858_50.jpg",
@@ -8761,7 +9081,8 @@
       ]
     ],
     "light": "dark",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "IMG_3378_1798731664858_51.jpg",
@@ -8792,7 +9113,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3379_1798731664858_52.jpg",
@@ -8823,7 +9145,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3380_1798731664858_53.jpg",
@@ -8850,7 +9173,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3386_1798731664858_54.jpg",
@@ -8881,7 +9205,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3389_1798731664858_55.jpg",
@@ -8904,7 +9229,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3391_1798731664858_56.jpg",
@@ -8935,7 +9261,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3396_1798731664858_57.jpg",
@@ -8966,7 +9293,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3397_1798731664858_58.jpg",
@@ -8997,7 +9325,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3400_1798731664858_59.jpg",
@@ -9028,7 +9357,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3402_1798731664858_60.jpg",
@@ -9059,7 +9389,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3404_1798731664858_61.jpg",
@@ -9090,7 +9421,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3405_1798731664858_62.jpg",
@@ -9121,7 +9453,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3406_1798731664858_63.jpg",
@@ -9152,7 +9485,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3407_1798731664858_64.jpg",
@@ -9179,7 +9513,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3409_1798731664858_65.jpg",
@@ -9210,7 +9545,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3430_1798731664858_66.jpg",
@@ -9237,7 +9573,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3431_1798731664858_67.jpg",
@@ -9268,7 +9605,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3432_1798731664858_68.jpg",
@@ -9299,7 +9637,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3411_1798731664858_69.jpg",
@@ -9330,7 +9669,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3433_1798731664858_70.jpg",
@@ -9361,7 +9701,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3434_1798731664858_71.jpg",
@@ -9392,7 +9733,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3435_1798731664858_72.jpg",
@@ -9423,7 +9765,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "DSC_3136_1798731664858_73.jpg",
@@ -9450,7 +9793,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3169_1798731664858_74.jpg",
@@ -9481,7 +9825,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3170_1798731664858_75.jpg",
@@ -9512,7 +9857,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "IMG_3440_1798731664858_76.jpg",
@@ -9543,7 +9889,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3442_1798731664858_77.jpg",
@@ -9574,7 +9921,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3444_1798731664858_78.jpg",
@@ -9605,7 +9953,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3454_1798731664858_79.jpg",
@@ -9636,7 +9985,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "DSC_3176_1798731664858_80.jpg",
@@ -9667,7 +10017,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3180_1798731664858_81.jpg",
@@ -9698,7 +10049,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3188_1798731664858_82.jpg",
@@ -9725,7 +10077,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3191_1798731664858_83.jpg",
@@ -9756,7 +10109,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "IMG_3455_1798731664858_84.jpg",
@@ -9787,7 +10141,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3456_1798731664858_85.jpg",
@@ -9818,7 +10173,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3457_1798731664858_86.jpg",
@@ -9849,7 +10205,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3458_1798731664858_87.jpg",
@@ -9880,7 +10237,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "DSC_3200_1798731664858_88.jpg",
@@ -9911,7 +10269,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.563
   },
   {
     "filename": "IMG_3460_1798731664858_89.jpg",
@@ -9942,7 +10301,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3461_1798731664858_90.jpg",
@@ -9969,7 +10329,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3464_1798731664858_91.jpg",
@@ -10000,7 +10361,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3465_1798731664858_92.jpg",
@@ -10031,7 +10393,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3466_1798731664858_93.jpg",
@@ -10058,7 +10421,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3470_1798731664858_94.jpg",
@@ -10081,7 +10445,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3479_1798731664858_95.jpg",
@@ -10112,7 +10477,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3480_1798731664858_96.jpg",
@@ -10143,7 +10509,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3482_1798731664858_97.jpg",
@@ -10174,7 +10541,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3483_1798731664858_98.jpg",
@@ -10205,7 +10573,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3489_1798731664858_99.jpg",
@@ -10236,7 +10605,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3490_1798731664858_100.jpg",
@@ -10263,7 +10633,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "DSC_3224_1798731664858_101.jpg",
@@ -10290,7 +10661,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3225_1798731664858_102.jpg",
@@ -10321,7 +10693,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3226_1798731664858_103.jpg",
@@ -10352,7 +10725,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3227_1798731664858_104.jpg",
@@ -10383,7 +10757,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.563
   },
   {
     "filename": "DSC_3228_1798731664858_105.jpg",
@@ -10414,7 +10789,8 @@
       ]
     ],
     "light": "mid",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "DSC_3229_1798731664858_106.jpg",
@@ -10445,7 +10821,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.778
   },
   {
     "filename": "IMG_3491_1798731664858_107.jpg",
@@ -10476,7 +10853,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3493_1798731664858_108.jpg",
@@ -10507,7 +10885,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3494_1798731664858_109.jpg",
@@ -10530,7 +10909,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3495_1798731664858_110.jpg",
@@ -10561,7 +10941,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3497_1798731664858_111.jpg",
@@ -10592,7 +10973,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3500_1798731664858_112.jpg",
@@ -10623,7 +11005,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3502_1798731664858_113.jpg",
@@ -10654,7 +11037,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3503_1798731664858_114.jpg",
@@ -10685,7 +11069,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3504_1798731664858_115.jpg",
@@ -10716,7 +11101,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 1.333
   },
   {
     "filename": "IMG_3505_1798731664858_116.jpg",
@@ -10747,7 +11133,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3507_1798731664858_117.jpg",
@@ -10774,7 +11161,8 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   },
   {
     "filename": "IMG_3511_1798731664858_118.jpg",
@@ -10805,6 +11193,7 @@
       ]
     ],
     "light": "bright",
-    "hidden": true
+    "hidden": true,
+    "ratio": 0.75
   }
 ]

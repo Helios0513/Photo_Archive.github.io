@@ -1076,6 +1076,7 @@ body.social-on .ph-info .ph-exif, body.social-on .ph-info .ph-story { padding-ri
 .bl-hr-star::before { content: "✦"; color: var(--accent); font-size: 18px; }
 .bl-ph { margin: 16px 0; }
 .bl-read .bl-ph.wide { margin-left: -8%; margin-right: -8%; }
+.bl-ph > img, .bl-feat > img { aspect-ratio: auto var(--ar, auto); }
 .bl-ph > img { display: block; width: 100%; border-radius: 4px; cursor: zoom-in; }
 .bl-ph > img + img { margin-top: 8px; }
 .bl-grid { display: grid; gap: 6px; grid-template-columns: repeat(var(--n, 2), 1fr); }
