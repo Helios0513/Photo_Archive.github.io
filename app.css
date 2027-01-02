@@ -457,11 +457,7 @@ body.top-visible .toolbar { top: var(--top-h); }
 /* ---------- 별자리 ---------- */
 .cons-search { width: 100%; height: 38px; border-radius: 999px; border: 1px solid var(--line); background: var(--glass); padding: 0 16px; font-size: 13px; backdrop-filter: blur(10px); }
 
-/* ---------- 방명록 ---------- */
-.gb { display: grid; grid-template-columns: minmax(300px, 400px) minmax(0, 1fr); gap: clamp(24px, 4vw, 60px); align-items: start; }
-.gb-form { position: sticky; top: calc(var(--top-h) + 24px); background: var(--bg-2); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
-.gb-form h3 { margin: 0 0 4px; font-family: var(--f-display); font-weight: 400; font-size: 34px; }
-.gb-form p { margin: 0 0 18px; color: var(--ink-3); font-size: 13px; }
+/* ---------- 입력칸 · 버튼 ---------- */
 .field { display: block; margin-bottom: 12px; }
 .field span { display: block; font-size: 12px; color: var(--ink-2); margin-bottom: 6px; }
 .field input, .field textarea, .field select {
@@ -484,17 +480,7 @@ body.top-visible .toolbar { top: var(--top-h); }
 .btn:disabled { opacity: .5; cursor: not-allowed; }
 .btn .arrow { transition: transform .4s var(--ease); }
 @media (hover: hover) and (pointer: fine) { .btn:hover .arrow { transform: translateX(4px); } }
-.gb-status { font-size: 12.5px; color: var(--ink-2); margin-top: 10px; min-height: 18px; }
-.gb-wall { columns: 2; column-gap: 16px; }
-.note { position: relative; break-inside: avoid; margin-bottom: 16px; padding: 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-2); }
-.note.new { border-color: var(--accent); }
-/* 막 붙인 글에는 테이프 한 조각 */
-.note.new::before { content: ""; position: absolute; top: -9px; left: 50%; width: 70px; height: 18px; background: color-mix(in srgb, var(--accent) 38%, transparent); transform: translateX(-50%) rotate(-3deg); border-radius: 2px; }
 @keyframes noteIn { from { opacity: 0; transform: translateY(-14px) scale(.98); } }
-.note p { margin: 0 0 16px; font-size: 15px; line-height: 1.75; white-space: pre-wrap; word-break: break-word; }
-.note footer { display: flex; justify-content: space-between; color: var(--ink-3); gap: 10px; }
-.note footer b { color: var(--ink); font-weight: 600; font-family: var(--f-body); text-transform: none; letter-spacing: 0; font-size: 13px; }
-.note:nth-child(4n+1) p { font-family: var(--f-display); font-size: 22px; line-height: 1.3; }
 
 /* ---------- 작가 소개 (오른쪽 서랍) ---------- */
 .drawer-back { position: fixed; inset: 0; z-index: 95; background: rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .5s ease; }
@@ -637,8 +623,6 @@ html.theme-vt::view-transition-old(root), html.theme-vt::view-transition-new(roo
   .tl-group { grid-template-columns: 1fr; gap: 14px; }
   .tl-date { position: static; display: flex; align-items: baseline; gap: 14px; }
   .tl-date b { font-size: 44px; }
-  .gb { grid-template-columns: 1fr; }
-  .gb-form { position: static; }
   .qitem { grid-template-columns: 90px minmax(0, 1fr); }
   .qitem img { width: 90px; height: 70px; }
   .qitem > .qside { grid-column: 1 / -1; }
@@ -653,7 +637,7 @@ html.theme-vt::view-transition-old(root), html.theme-vt::view-transition-new(roo
   .dock { left: 12px; right: 12px; transform: none; overflow-x: auto; scrollbar-width: none; justify-content: flex-start; }
   .dock::-webkit-scrollbar { display: none; }
   .dock.away { transform: translateY(140%); }
-  /* 휴대폰: 메뉴 5개가 한 줄에 다 보이도록 글씨를 조금 줄이고 고르게 나눠요 */
+  /* 휴대폰: 메뉴가 한 줄에 다 보이도록 글씨를 조금 줄이고 고르게 나눠요 */
   .dock { justify-content: space-between; }
   .dock a { flex: 1 1 auto; text-align: center; padding: 9px 8px; font-size: 11.5px; letter-spacing: -.01em; }
   .page-head { grid-template-columns: 1fr; }
@@ -668,7 +652,6 @@ html.theme-vt::view-transition-old(root), html.theme-vt::view-transition-new(roo
   .tl-grid { columns: 2; column-gap: 8px; }
   .tl-grid .ph { margin-bottom: 8px; }
   .palette { gap: 2px; height: 26px; }
-  .gb-wall { columns: 1; }
   .drawer { padding: 24px 22px 60px; }
   .mgr-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
   .settings-form { grid-template-columns: 1fr; }
