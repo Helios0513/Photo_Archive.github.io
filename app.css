@@ -1280,7 +1280,7 @@ body.rewinding .progress i { box-shadow: none; }
 /* ===== 홈: 연못 ===== */
 /* 메인은 연못이 화면을 꽉 채워요. 바깥 틀이 더 길어 아래에 빈 바탕이 보이던 것을 막고, 당겨 내려도 물색이 보이게 해요 */
 body[data-route="home"] { background: #06262a; } body[data-route="home"] #view { min-height: 0; }
-.ph { position: relative; height: 100vh; height: 100dvh; min-height: 480px; overflow: hidden; background: #06262a; color: #f6f3ea; }
+section.ph { position: relative; height: 100vh; height: 100dvh; min-height: 480px; overflow: hidden; background: #06262a; color: #f6f3ea; }
 .ph .pond-cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .ph-text { position: absolute; left: var(--gutter); right: var(--gutter); bottom: 62px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px 48px; }
 .ph h1 { margin: 0 0 0 -.05em; font-family: Pretendard, sans-serif; font-weight: 900; font-size: clamp(60px, 12vw, 230px); letter-spacing: -.06em; line-height: .78; padding-bottom: .05em; }
@@ -1300,3 +1300,24 @@ body[data-route="home"] { background: #06262a; } body[data-route="home"] #view {
 /* 사진 올리기: 모두 보관만 */
 .q-hide-all { margin-top: 16px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--bg-2); font-size: 14px; flex-wrap: wrap; }
 .q-hide-all input { width: 18px; height: 18px; }
+
+/* ===== 메인 ↔ 사진 이어 보기 ===== */
+.pg { position: fixed; inset: 0; z-index: 2; overflow: hidden; visibility: hidden; background: var(--bg); transform: translate3d(100%,0,0); } .pg.on { visibility: visible; will-change: transform; }
+body[data-route="home"], body[data-route="home"] section.ph { overscroll-behavior: none; } @media (min-height: 481px) { section.ph { touch-action: pinch-zoom; } }
+.ph-go { position: relative; } .ph-go dd { display: flex; align-items: center; gap: 5px; } .ph-go a::after { content: ""; position: absolute; inset: -12px -10px; }
+.ph-go svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; opacity: .85; transform: rotate(90deg); }
+.ph-go:hover svg { opacity: 1; }
+section.ph .ph-peek { opacity: 1; transition: none; }
+/* 사진 한 장이 화면 끝에서 살짝 */
+section.ph .ph-peek { position: absolute; bottom: 0; left: 50%; width: 132px; height: 88px; object-fit: cover; border-radius: 5px 5px 0 0; transform: translate(-50%, 102%); pointer-events: none; }
+.hint-go .ph-peek { animation: peekY 3.4s cubic-bezier(.3,.7,.2,1) both; }
+@keyframes peekY { 0%, 100% { transform: translate(-50%, 102%); } 32%, 62% { transform: translate(-50%, 78%); } }
+/* 숫자 옆 화살표가 두 번 까딱 */
+.hint-go .ph-go svg { animation: nodY 1.5s ease-in-out .5s 2; }
+@keyframes nodY { 50% { transform: translateY(4px) rotate(90deg); } }
+@media (max-width: 860px) {
+  .ph-go svg { transform: none; }
+  section.ph .ph-peek { left: auto; right: 0; bottom: 196px; width: 78px; height: 104px; border-radius: 5px 0 0 5px; transform: translateX(102%); } .hint-go .ph-peek { animation-name: peekX; }
+  @keyframes peekX { 0%, 100% { transform: translateX(102%); } 32%, 62% { transform: translateX(78%); } }
+  .hint-go .ph-go svg { animation-name: nodX; } @keyframes nodX { 50% { transform: translateX(4px); } }
+}
