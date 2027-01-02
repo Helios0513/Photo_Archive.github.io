@@ -1295,7 +1295,9 @@ body.rewinding .progress i { box-shadow: none; }
 #filterN[hidden] { display: none; }
 
 /* ===== 홈: 연못 ===== */
-.ph { position: relative; height: 100vh; height: 100svh; min-height: 480px; overflow: hidden; background: #06262a; color: #f6f3ea; }
+/* 메인은 연못이 화면을 꽉 채워요. 바깥 틀이 더 길어 아래에 빈 바탕이 보이던 것을 막고, 당겨 내려도 물색이 보이게 해요 */
+body[data-route="home"] { background: #06262a; } body[data-route="home"] #view { min-height: 0; }
+.ph { position: relative; height: 100vh; height: 100dvh; min-height: 480px; overflow: hidden; background: #06262a; color: #f6f3ea; }
 .ph .pond-cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .ph-text { position: absolute; left: var(--gutter); right: var(--gutter); bottom: 62px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px 48px; }
 .ph h1 { margin: 0 0 0 -.05em; font-family: Pretendard, sans-serif; font-weight: 900; font-size: clamp(60px, 12vw, 230px); letter-spacing: -.06em; line-height: .78; padding-bottom: .05em; }
