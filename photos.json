@@ -11195,5 +11195,32 @@
     "light": "bright",
     "hidden": true,
     "ratio": 0.75
+  },
+  {
+    "filename": "R0000019_1798877272712_0.jpg",
+    "info": "RICOH GR IV HDF 18mm f2.8 1/20s iso 400",
+    "date": "2026-12-29",
+    "time": "19:34:56",
+    "color": "warm",
+    "palette": [
+      [
+        "brown",
+        0.432
+      ],
+      [
+        "black",
+        0.28
+      ],
+      [
+        "orange",
+        0.182
+      ],
+      [
+        "red",
+        0.032
+      ]
+    ],
+    "light": "dark",
+    "ratio": 1.5
   }
 ]
